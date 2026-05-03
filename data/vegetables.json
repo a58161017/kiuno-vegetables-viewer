@@ -1,0 +1,8480 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-03",
+  "vegetables": {
+    "cabbage": {
+      "id": "cabbage",
+      "names": {
+        "zh": "高麗菜",
+        "zh_alt": [
+          "甘藍",
+          "包心菜",
+          "玻璃菜"
+        ],
+        "en": null,
+        "scientific": "Brassica oleracea"
+      },
+      "wiki_title": "結球甘藍",
+      "family": null,
+      "intro": "十字花科蕓薹屬的二年生草本，是台灣最普及的葉菜類。葉片層疊成球狀。雲林、彰化、梨山為主產區，平地冬季、高山夏季皆有產出，幾乎全年供應。可炒、煮湯、醃酸菜或製作泡菜。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化",
+        "梨山"
+      ],
+      "varieties": [
+        "平地高麗菜",
+        "梨山高麗菜",
+        "初秋高麗菜",
+        "山地高麗菜"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 K",
+        "膳食纖維",
+        "葉酸"
+      ],
+      "storage": "冷藏 2-3 週；切後以保鮮膜包覆 1 週內食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-80 元/顆"
+        },
+        {
+          "region": "中部",
+          "range": "25-70 元/顆"
+        },
+        {
+          "region": "南部",
+          "range": "25-70 元/顆"
+        },
+        {
+          "region": "東部",
+          "range": "30-75 元/顆"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cabbage.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-cabbage.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "napa-cabbage": {
+      "id": "napa-cabbage",
+      "names": {
+        "zh": "大白菜",
+        "zh_alt": [
+          "包心白菜",
+          "結球白菜"
+        ],
+        "en": null,
+        "scientific": "Brassica rapa"
+      },
+      "wiki_title": "大白菜",
+      "family": null,
+      "intro": "十字花科蕓薹屬的二年生草本，葉片緊密包心呈長橢圓形。雲林、彰化、嘉義為主產區，10-3 月為盛產期。是火鍋、白菜滷、酸白菜的主角，台灣冬季餐桌不可或缺。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化",
+        "嘉義"
+      ],
+      "varieties": [
+        "山東大白菜",
+        "包心白菜",
+        "天津白菜"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 K",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "冷藏 1-2 週；切後保鮮膜包覆 1 週內食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-80 元/顆"
+        },
+        {
+          "region": "中部",
+          "range": "25-70 元/顆",
+          "note": "雲林產地"
+        },
+        {
+          "region": "南部",
+          "range": "25-70 元/顆"
+        },
+        {
+          "region": "東部",
+          "range": "30-75 元/顆"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:BrassicaPekinensis.jpg",
+        "license": "CC BY 2.5",
+        "local": "data/covers/vegetable-napa-cabbage.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bok-choy": {
+      "id": "bok-choy",
+      "names": {
+        "zh": "小白菜",
+        "zh_alt": [
+          "青菜"
+        ],
+        "en": null,
+        "scientific": "芸薹属 芸薹"
+      },
+      "wiki_title": "青江菜",
+      "family": null,
+      "intro": "十字花科蕓薹屬的一年生草本，葉柄白色或淺綠色、葉片寬大。生長期短可全年供應。台灣全島常見，是餐桌最日常的綠葉菜，清炒、做湯、燙青菜皆宜。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "白梗小白菜",
+        "青梗小白菜",
+        "蘇州青"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 A",
+        "鈣",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 3-5 天；放濕紙巾保鮮；買回後盡早食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-50 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-45 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-45 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-50 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baby_Pak_Choi_%2801%29.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-bok-choy.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "pak-choi": {
+      "id": "pak-choi",
+      "names": {
+        "zh": "青江菜",
+        "zh_alt": [
+          "湯匙菜",
+          "青江白菜"
+        ],
+        "en": null,
+        "scientific": "芸薹属 芸薹"
+      },
+      "wiki_title": "青江菜",
+      "family": null,
+      "intro": "十字花科蕓薹屬的一年生草本，葉柄較寬扁、形如湯匙。雲林、彰化、桃園為主產區。生長期僅 30-40 天，全年皆可採收。葉片青翠、口感清脆，是中式炒青菜首選。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化",
+        "桃園"
+      ],
+      "varieties": [
+        "青江白菜",
+        "湯匙白菜",
+        "上海青"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 C",
+        "鈣",
+        "鐵"
+      ],
+      "storage": "冷藏 3-5 天；用報紙包裹保濕。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-50 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-45 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-45 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-50 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baby_Pak_Choi_%2801%29.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-pak-choi.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "spinach": {
+      "id": "spinach",
+      "names": {
+        "zh": "菠菜",
+        "zh_alt": [
+          "菠薐菜"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "菠菜",
+      "family": null,
+      "intro": "莧科菠菜屬的一年生草本。葉片肥厚多汁、含豐富鐵質與葉酸。彰化、雲林為主產區，喜涼爽冬季。10 月至隔年 3 月為盛產期。汆燙、蛋花湯、生菜沙拉皆適合，是大力水手的最愛。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "彰化",
+        "雲林"
+      ],
+      "varieties": [
+        "平菠菜",
+        "皺葉菠菜",
+        "尖葉菠菜"
+      ],
+      "nutrition": [
+        "鐵質",
+        "葉酸",
+        "維生素 K",
+        "鎂"
+      ],
+      "storage": "冷藏 3-5 天；連根存放保鮮較久；汆燙後可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "40-80 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_14.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-spinach.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "water-spinach": {
+      "id": "water-spinach",
+      "names": {
+        "zh": "空心菜",
+        "zh_alt": [
+          "蕹菜",
+          "通菜"
+        ],
+        "en": null,
+        "scientific": "Ipomoea aquatica"
+      },
+      "wiki_title": "蕹菜",
+      "family": null,
+      "intro": "旋花科番薯屬的多年生水生草本。莖中空故名「空心菜」，葉片青嫩、口感清脆。喜濕熱，4-10 月為盛產期。台灣夏季最常見的青菜，搭配蒜、辣椒、蝦醬大火快炒最對味。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "陸生空心菜",
+        "水生空心菜",
+        "竹葉空心菜"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 C",
+        "鐵質",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 2-3 天；不耐久放；當天食用最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "20-40 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "20-40 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "25-50 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:N_Ipoa_D1600.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-water-spinach.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "sweet-potato-leaf": {
+      "id": "sweet-potato-leaf",
+      "names": {
+        "zh": "地瓜葉",
+        "zh_alt": [
+          "番薯葉",
+          "過溝菜蕨"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "番薯葉",
+      "family": null,
+      "intro": "旋花科番薯屬的根莖植物的嫩葉。台灣俗稱「過貓菜」「番薯藤」（與蕨類過貓不同）。3-11 月皆可採收，全台農家庭院可見。汆燙後拌蒜末、麻油，是農家風味菜。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "黃金地瓜葉",
+        "綠地瓜葉"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 C",
+        "鐵質",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 3-5 天；汆燙後可冷藏保存 2-3 天。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "20-40 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "15-35 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "15-35 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "20-40 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sweet_Potato_Leaf%2C_Taichung%2C_Taiwan_02.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-sweet-potato-leaf.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "kale": {
+      "id": "kale",
+      "names": {
+        "zh": "芥藍",
+        "zh_alt": [
+          "格藍菜"
+        ],
+        "en": null,
+        "scientific": "Brassica oleracea"
+      },
+      "wiki_title": "芥藍",
+      "family": null,
+      "intro": "十字花科蕓薹屬的二年生草本。葉片厚實、葉緣捲曲、口感較硬，需稍微汆燙再炒。雲林、嘉義為主產區，10 月至隔年 3 月為盛產期。是港式料理「白灼芥蘭」的主角。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "嘉義"
+      ],
+      "varieties": [
+        "中華芥蘭",
+        "雷公芥蘭",
+        "白花芥蘭"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 K",
+        "鈣",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1 週；汆燙後可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gailan.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-kale.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "mustard-greens": {
+      "id": "mustard-greens",
+      "names": {
+        "zh": "芥菜",
+        "zh_alt": [
+          "刈菜",
+          "長年菜"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "芥菜",
+      "family": null,
+      "intro": "十字花科蕓薹屬的二年生草本。葉片寬大、味道帶辛辣與微苦。雲林、苗栗、屏東為主產區，11 月至隔年 2 月為盛產期。台灣傳統年菜「長年菜」即為芥菜，象徵長壽。亦可醃製成酸菜、雪裡紅、福菜。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "苗栗",
+        "屏東"
+      ],
+      "varieties": [
+        "大芥菜",
+        "小芥菜",
+        "包心芥菜"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 K",
+        "葉酸",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1-2 週；醃製可長期保存（酸菜、雪裡紅）。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brassica_juncea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-168.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-mustard-greens.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "amaranth": {
+      "id": "amaranth",
+      "names": {
+        "zh": "莧菜",
+        "zh_alt": [
+          "紅莧菜",
+          "白莧菜"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "莧菜",
+      "family": null,
+      "intro": "莧科莧屬的一年生草本。葉片柔軟、紅葉品種富含花青素。喜溫暖夏季，4-10 月為盛產期。台灣傳統市場常見，汆燙拌蒜或加入小魚乾煮湯，是夏季消暑蔬菜。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "白莧菜",
+        "紅莧菜",
+        "彩莧菜"
+      ],
+      "nutrition": [
+        "鐵質",
+        "鈣",
+        "維生素 A",
+        "葉酸"
+      ],
+      "storage": "冷藏 2-3 天；不耐久放；當天食用最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "20-40 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "20-40 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "25-50 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Amaranthus_tricolor6.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-amaranth.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "lettuce-romaine": {
+      "id": "lettuce-romaine",
+      "names": {
+        "zh": "蘿蔓",
+        "zh_alt": [
+          "蘿蔓萵苣"
+        ],
+        "en": null,
+        "scientific": "Lactuca sativa"
+      },
+      "wiki_title": "蘿蔓萵苣",
+      "family": null,
+      "intro": "菊科萵苣屬的一年生草本。葉片直立成束、口感爽脆，是凱薩沙拉的經典基底。雲林、彰化為主產區，10 月至隔年 4 月為盛產期。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化"
+      ],
+      "varieties": [
+        "蘿蔓萵苣",
+        "綠蘿蔓",
+        "紅蘿蔓"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 K",
+        "葉酸",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1 週；用濕紙巾包裹保鮮；不耐冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "40-80 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Starr_070730-7911_Lactuca_sativa.jpg",
+        "license": "CC BY 3.0",
+        "local": "data/covers/vegetable-lettuce-romaine.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "lettuce": {
+      "id": "lettuce",
+      "names": {
+        "zh": "萵苣",
+        "zh_alt": [
+          "生菜",
+          "美生菜"
+        ],
+        "en": null,
+        "scientific": "Lactuca sativa"
+      },
+      "wiki_title": "萵苣",
+      "family": null,
+      "intro": "菊科萵苣屬的一年生草本，結球萵苣俗稱「美生菜」。葉片緊密包心、口感脆嫩多汁，是漢堡與沙拉的主要食材。彰化、雲林為主產區，喜涼爽季節。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "彰化",
+        "雲林"
+      ],
+      "varieties": [
+        "美生菜",
+        "結球萵苣",
+        "奶油萵苣"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "葉酸",
+        "水分",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1-2 週；切後易氧化變紅；建議當餐切用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/顆"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/顆"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/顆"
+        },
+        {
+          "region": "東部",
+          "range": "40-80 元/顆"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kropsla_herfst.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-lettuce.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "a-cai": {
+      "id": "a-cai",
+      "names": {
+        "zh": "A 菜",
+        "zh_alt": [
+          "萵仔菜",
+          "鵝仔菜"
+        ],
+        "en": null,
+        "scientific": "Lactuca sativa"
+      },
+      "wiki_title": "萵苣",
+      "family": null,
+      "intro": "菊科萵苣屬的台灣常見葉用萵苣，俗稱「鵝仔菜」「萵仔菜」。葉片寬大、口感清脆帶微苦。全台廣泛栽培，10 月至隔年 4 月為盛產期。汆燙拌蒜末或薑絲炒最家常。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "A 仔菜",
+        "圓葉萵苣",
+        "尖葉萵苣"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "葉酸",
+        "鎂",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 3-5 天；用濕紙巾保鮮。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "20-40 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "20-40 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "25-50 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kropsla_herfst.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-a-cai.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "choy-sum": {
+      "id": "choy-sum",
+      "names": {
+        "zh": "油菜",
+        "zh_alt": [
+          "菜心"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "油菜",
+      "family": null,
+      "intro": "十字花科蕓薹屬的一年生草本。柔嫩花莖與葉片是其食用部位，11 月至隔年 3 月為盛產期。全台廣泛栽培，是港式料理「燙油菜」的主角。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "油菜心",
+        "菜心",
+        "白菜心"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "維生素 C",
+        "葉酸",
+        "鈣"
+      ],
+      "storage": "冷藏 3-5 天；汆燙後可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brassica_napus_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-169.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-choy-sum.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "tong-ho": {
+      "id": "tong-ho",
+      "names": {
+        "zh": "茼蒿",
+        "zh_alt": [
+          "打某菜"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "茼蒿",
+      "family": null,
+      "intro": "菊科菊屬的一年生草本。葉片有獨特香氣、口感柔軟，台灣冬季火鍋必備青菜。雲林、彰化為主產區，10 月至隔年 3 月為盛產期。台語俗稱「打某菜」因煮後體積大幅縮小。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化"
+      ],
+      "varieties": [
+        "寬葉茼蒿",
+        "細葉茼蒿"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 K",
+        "葉酸",
+        "鉀"
+      ],
+      "storage": "冷藏 3-5 天；不耐久放；當天料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Glebionis_February_2008-1.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-tong-ho.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chinese-celery": {
+      "id": "chinese-celery",
+      "names": {
+        "zh": "芹菜",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Apium graveolens"
+      },
+      "wiki_title": "芹菜",
+      "family": null,
+      "intro": "繖形科芹屬的二年生草本，較西洋芹細小、香氣濃郁。雲林、彰化為主產區，10 月至隔年 3 月為盛產期。常作為配菜增香，亦可包餡（韭菜盒子配料）、肉羹配料。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化"
+      ],
+      "varieties": [
+        "中國芹菜",
+        "白芹菜",
+        "青芹菜"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "葉酸",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "冷藏 1 週；用報紙包裹保濕。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Snijselderij_Apium_graveolens.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-chinese-celery.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "celery-western": {
+      "id": "celery-western",
+      "names": {
+        "zh": "西洋芹",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Apium graveolens"
+      },
+      "wiki_title": "旱芹",
+      "family": null,
+      "intro": "繖形科芹屬的二年生草本，葉柄粗壯肥厚、含水量高。彰化、雲林為主產區，10 月至隔年 3 月為盛產期。多作為西式料理（冷盤、湯底蔬菜湯）、果汁原料。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "彰化",
+        "雲林"
+      ],
+      "varieties": [
+        "美國芹菜",
+        "紅梗西芹"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "葉酸",
+        "鉀",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1-2 週；用鋁箔紙包裹保鮮。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Snijselderij_Apium_graveolens.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-celery-western.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "edible-chrysanthemum": {
+      "id": "edible-chrysanthemum",
+      "names": {
+        "zh": "山茼蒿",
+        "zh_alt": [
+          "山菊"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "茼蒿",
+      "family": null,
+      "intro": "菊科菊屬的野生型茼蒿，葉片較細裂、香氣強烈。山區零星採集為主，10 月至隔年 3 月為盛產期。多用於羹湯、火鍋。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "山區零星"
+      ],
+      "varieties": [
+        "山茼蒿",
+        "細葉野菊"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 K",
+        "鐵質"
+      ],
+      "storage": "冷藏 3-5 天；不耐久放。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "40-80 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Glebionis_February_2008-1.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-edible-chrysanthemum.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chinese-spinach": {
+      "id": "chinese-spinach",
+      "names": {
+        "zh": "紅鳳菜",
+        "zh_alt": [
+          "紫背菜"
+        ],
+        "en": null,
+        "scientific": "Gynura bicolor"
+      },
+      "wiki_title": "紅鳳菜",
+      "family": null,
+      "intro": "菊科菊三七屬的多年生草本。葉片正面綠色背面紫色為其招牌特色，故名「紫背菜」。3-10 月為盛產期。麻油爆香薑末快炒，是台灣傳統補血料理。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "紅鳳菜",
+        "紫背天葵"
+      ],
+      "nutrition": [
+        "鐵質",
+        "花青素",
+        "維生素 A",
+        "鈣"
+      ],
+      "storage": "冷藏 3-5 天；汆燙後可冷藏保存 2-3 天。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gynurabicolor.PNG",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-chinese-spinach.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "malabar-spinach": {
+      "id": "malabar-spinach",
+      "names": {
+        "zh": "皇宮菜",
+        "zh_alt": [
+          "落葵",
+          "木耳菜"
+        ],
+        "en": null,
+        "scientific": "Basella alba"
+      },
+      "wiki_title": "落葵",
+      "family": null,
+      "intro": "落葵科落葵屬的多年生草本，葉片肉質肥厚、口感滑嫩。喜溫暖，4-10 月為盛產期。台灣俗稱「皇宮菜」「木耳菜」。汆燙拌蒜或薑絲炒最家常。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "紅梗落葵",
+        "綠梗落葵"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "鈣",
+        "鐵質",
+        "葉酸"
+      ],
+      "storage": "冷藏 3-5 天；不耐久放。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Basella_alba-2.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-malabar-spinach.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "cabbage-savoy": {
+      "id": "cabbage-savoy",
+      "names": {
+        "zh": "皺葉甘藍",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Brassica oleracea"
+      },
+      "wiki_title": "結球甘藍",
+      "family": null,
+      "intro": "十字花科蕓薹屬的高麗菜變種，葉片表面皺褶富有立體感、口感較柔軟。梨山等高海拔山區零星栽培，11 月至隔年 3 月為盛產期，市場較少見。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "梨山"
+      ],
+      "varieties": [
+        "皺葉甘藍"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 K",
+        "膳食纖維",
+        "葉酸"
+      ],
+      "storage": "冷藏 2-3 週；切後保鮮膜包覆 1 週內食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/顆",
+          "note": "罕見"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/顆"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/顆"
+        },
+        {
+          "region": "東部",
+          "range": "60-150 元/顆"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cabbage.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-cabbage-savoy.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03",
+      "wiki_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Cabbage.jpg",
+      "wiki_image": "Cabbage.jpg"
+    },
+    "kale-curly": {
+      "id": "kale-curly",
+      "names": {
+        "zh": "羽衣甘藍",
+        "zh_alt": [
+          "捲葉甘藍",
+          "凱爾"
+        ],
+        "en": null,
+        "scientific": "Brassica oleracea"
+      },
+      "wiki_title": "羽衣甘藍",
+      "family": null,
+      "intro": "十字花科蕓薹屬的葉用甘藍，葉片皺曲不結球。是近年備受推崇的「超級食物」（superfood），生食、蔬果汁、健康沙拉皆適用。台灣全島有溫室栽培，10 月至隔年 3 月為盛產期。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "紫色羽衣甘藍",
+        "綠色羽衣甘藍",
+        "恐龍羽衣甘藍"
+      ],
+      "nutrition": [
+        "維生素 K（極高）",
+        "維生素 C",
+        "維生素 A",
+        "鈣"
+      ],
+      "storage": "冷藏 1-2 週；不耐久放軟化；可冷凍保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "60-150 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Boerenkool.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-kale-curly.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "white-radish": {
+      "id": "white-radish",
+      "names": {
+        "zh": "白蘿蔔",
+        "zh_alt": [
+          "菜頭"
+        ],
+        "en": null,
+        "scientific": "Raphanus raphanistrum"
+      },
+      "wiki_title": "蘿蔔",
+      "family": "蔔同属十字花科",
+      "intro": "十字花科蘿蔔屬的二年生草本根莖。白色長形或圓形塊根，水分含量高。雲林、彰化、美濃為主產區，11 月至隔年 3 月為盛產期。煮湯、燉肉、醃漬蘿蔔糕、菜頭粿，是台灣冬季餐桌主角。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化",
+        "美濃"
+      ],
+      "varieties": [
+        "梅花蘿蔔",
+        "杙白蘿蔔",
+        "白玉蘿蔔"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "膳食纖維",
+        "鉀",
+        "消化酵素"
+      ],
+      "storage": "冷藏 1-2 週；切片可冷凍；醃漬可長期保存（蘿蔔乾、菜脯）。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "20-45 元/斤",
+          "note": "美濃產地"
+        },
+        {
+          "region": "東部",
+          "range": "30-55 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Daikon.Japan.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-white-radish.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "carrot": {
+      "id": "carrot",
+      "names": {
+        "zh": "紅蘿蔔",
+        "zh_alt": [
+          "胡蘿蔔"
+        ],
+        "en": null,
+        "scientific": "Daucus carota"
+      },
+      "wiki_title": "胡蘿蔔",
+      "family": null,
+      "intro": "繖形科胡蘿蔔屬的二年生草本根莖。橙色長條狀，富含β-胡蘿蔔素。雲林、彰化、台南將軍為主產區，12 月至 4 月為盛產期。除料理外亦可榨汁、做沙拉、烘焙原料。",
+      "season_months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化",
+        "台南將軍"
+      ],
+      "varieties": [
+        "五吋人參",
+        "黑田五吋",
+        "金時胡蘿蔔"
+      ],
+      "nutrition": [
+        "β-胡蘿蔔素（極高）",
+        "維生素 A",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "冷藏 2-3 週；切後保鮮膜包覆 1 週內食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/斤",
+          "note": "將軍產地"
+        },
+        {
+          "region": "東部",
+          "range": "30-55 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:13-08-31-wien-redaktionstreffen-EuT-by-Bi-frie-037.jpg",
+        "license": "CC BY 3.0",
+        "local": "data/covers/vegetable-carrot.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "sweet-potato": {
+      "id": "sweet-potato",
+      "names": {
+        "zh": "地瓜",
+        "zh_alt": [
+          "番薯",
+          "甘藷"
+        ],
+        "en": null,
+        "scientific": "Ipomoea batatas"
+      },
+      "wiki_title": "番薯",
+      "family": null,
+      "intro": "旋花科番薯屬的多年生根莖植物。台灣俗稱「番薯」，是台灣文化中的重要食材。雲林、台南、高雄為主產區，全年皆可採收。烤地瓜、地瓜湯、地瓜飯、薯條皆人氣料理。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "台南",
+        "高雄"
+      ],
+      "varieties": [
+        "台農 57 號（黃皮黃肉）",
+        "台農 66 號（紅皮紅肉）",
+        "台農 73 號（紫皮紫肉）"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "維生素 A",
+        "鉀",
+        "β-胡蘿蔔素"
+      ],
+      "storage": "陰涼通風 2-3 週；不冷藏；發芽仍可食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-80 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-70 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "20-60 元/斤",
+          "note": "雲林產地"
+        },
+        {
+          "region": "東部",
+          "range": "30-75 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatasL_ja01.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-sweet-potato.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "potato": {
+      "id": "potato",
+      "names": {
+        "zh": "馬鈴薯",
+        "zh_alt": [
+          "洋芋",
+          "土豆"
+        ],
+        "en": null,
+        "scientific": "Solanum tuberosum"
+      },
+      "wiki_title": "馬鈴薯",
+      "family": null,
+      "intro": "茄科茄屬的塊莖植物。台灣以台中、雲林斗南為主產區，1-4 月為盛產期。多數仍仰賴進口（美國、加拿大）。馬鈴薯燉肉、薯條、薯泥、咖哩，是西式與中式料理的多面手。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中",
+        "雲林斗南"
+      ],
+      "varieties": [
+        "大葉克尼伯",
+        "克尼伯",
+        "種苗 2 號",
+        "玫瑰小馬鈴薯"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "維生素 C",
+        "鉀",
+        "維生素 B6"
+      ],
+      "storage": "陰涼黑暗通風處 2-4 週；發芽或變綠不可食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/斤",
+          "note": "斗南產地"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-55 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:234_Solanum_tuberosum_L.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-potato.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "taro": {
+      "id": "taro",
+      "names": {
+        "zh": "芋頭",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Colocasia esculenta"
+      },
+      "wiki_title": "芋",
+      "family": null,
+      "intro": "天南星科芋屬的多年生草本根莖。塊莖灰褐色、肉質鬆軟有獨特香氣。台中大甲、屏東為主產區，9 月至隔年 1 月為盛產期。芋頭飯、芋圓、芋頭蛋糕、芋粿巧皆為著名料理。",
+      "season_months": [
+        9,
+        10,
+        11,
+        12,
+        1
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "大甲",
+        "屏東",
+        "苗栗公館"
+      ],
+      "varieties": [
+        "大甲芋頭",
+        "麵芋",
+        "檳榔心芋",
+        "紅梗芋"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鉀",
+        "維生素 B6",
+        "錳"
+      ],
+      "storage": "陰涼通風 2 週；削皮後冷藏 3-5 天；蒸熟可冷凍。**生食可能引起皮膚搔癢，需熟食**。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-120 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-100 元/斤",
+          "note": "大甲產地"
+        },
+        {
+          "region": "南部",
+          "range": "55-110 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-120 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:TaroAKL.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-taro.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "onion": {
+      "id": "onion",
+      "names": {
+        "zh": "洋蔥",
+        "zh_alt": [
+          "圓蔥"
+        ],
+        "en": null,
+        "scientific": "Allium cepa"
+      },
+      "wiki_title": "洋蔥",
+      "family": null,
+      "intro": "石蒜科蔥屬的二年生草本鱗莖。屏東恆春為台灣最大產區，雲林、彰化亦有栽培，3-5 月為盛產期。半年量產半年進口。洋蔥湯、洋蔥圈、咖哩、滷肉，幾乎萬用。",
+      "season_months": [
+        3,
+        4,
+        5
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "屏東恆春",
+        "雲林"
+      ],
+      "varieties": [
+        "恆春洋蔥",
+        "黃皮洋蔥",
+        "紫皮洋蔥",
+        "白皮洋蔥"
+      ],
+      "nutrition": [
+        "槲皮素",
+        "維生素 C",
+        "膳食纖維",
+        "硫化物"
+      ],
+      "storage": "陰涼通風處 1 個月；切後冷藏 1 週內食用；發芽仍可食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "20-45 元/斤",
+          "note": "恆春產地"
+        },
+        {
+          "region": "東部",
+          "range": "30-55 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Onions_in_Peng_Chau.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-onion.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "ginger": {
+      "id": "ginger",
+      "names": {
+        "zh": "薑",
+        "zh_alt": [
+          "生薑"
+        ],
+        "en": null,
+        "scientific": "Zingiber officinale"
+      },
+      "wiki_title": "姜",
+      "family": null,
+      "intro": "薑科薑屬的多年生草本根莖。南投名間、嘉義太保為主產區，9 月至 12 月為盛產期。台灣分嫩薑（夏初）、粉薑（夏末）、老薑（冬季）三季。麻油雞、薑母鴨、薑湯為冬季溫補名菜。",
+      "season_months": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投名間",
+        "嘉義太保"
+      ],
+      "varieties": [
+        "嫩薑",
+        "粉薑",
+        "老薑",
+        "南薑"
+      ],
+      "nutrition": [
+        "薑辣素",
+        "鎂",
+        "鉀",
+        "錳"
+      ],
+      "storage": "陰涼通風 1-2 週；老薑可長期保存；用紙巾包裹冷藏可延長保鮮。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤",
+          "note": "南投名間產地"
+        },
+        {
+          "region": "南部",
+          "range": "60-140 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "65-150 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zingiber_officinale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-146.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-ginger.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "garlic": {
+      "id": "garlic",
+      "names": {
+        "zh": "大蒜",
+        "zh_alt": [
+          "蒜頭"
+        ],
+        "en": null,
+        "scientific": "Allium sativum"
+      },
+      "wiki_title": "蒜",
+      "family": null,
+      "intro": "石蒜科蔥屬的二年生草本鱗莖。雲林莿桐、台南學甲為主產區，3-5 月為採收期。蒜瓣可生食調味或料理使用，台灣餐桌幾乎無蒜不歡。蒜苗、青蒜、蒜頭三種型態各有用途。",
+      "season_months": [
+        3,
+        4,
+        5
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林莿桐",
+        "台南學甲"
+      ],
+      "varieties": [
+        "白蒜",
+        "紫皮蒜",
+        "獨頭蒜"
+      ],
+      "nutrition": [
+        "大蒜素",
+        "硒",
+        "錳",
+        "維生素 B6"
+      ],
+      "storage": "陰涼乾燥處 1-2 個月；剝皮後冷藏 1 週；發芽仍可食用但風味降低。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-250 元/斤",
+          "note": "新蒜時較便宜"
+        },
+        {
+          "region": "中部",
+          "range": "80-220 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "80-220 元/斤",
+          "note": "莿桐產地"
+        },
+        {
+          "region": "東部",
+          "range": "100-240 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Allium_sativum_Woodwill_1793.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-garlic.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "turmeric": {
+      "id": "turmeric",
+      "names": {
+        "zh": "薑黃",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "薑黃",
+      "family": null,
+      "intro": "薑科薑黃屬的多年生草本根莖。台灣南投、嘉義有少量栽培，10 月至隔年 1 月為採收期。台灣與印度料理重要香料，咖哩、薑黃飯、薑黃茶都需用到。被視為強力抗氧化食材。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投",
+        "嘉義"
+      ],
+      "varieties": [
+        "紅薑黃",
+        "黃薑黃",
+        "黑薑黃",
+        "白薑黃"
+      ],
+      "nutrition": [
+        "薑黃素（curcumin）",
+        "鐵質",
+        "錳",
+        "維生素 B6"
+      ],
+      "storage": "新鮮根莖冷藏 2 週；切片晒乾或粉末密封可保存 1 年。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "150-300 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "120-260 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "100-220 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "150-300 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Curcuma_longa_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-199.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-turmeric.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "burdock": {
+      "id": "burdock",
+      "names": {
+        "zh": "牛蒡",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Arctium lappa"
+      },
+      "wiki_title": "牛蒡",
+      "family": null,
+      "intro": "菊科牛蒡屬的二年生草本根莖。長條形深褐色，肉質脆嫩具獨特香氣。台南將軍、屏東為主產區，11 月至隔年 3 月為盛產期。日式料理常用，金平牛蒡、牛蒡天婦羅最為經典。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台南將軍",
+        "屏東"
+      ],
+      "varieties": [
+        "柳川理想（日式長牛蒡）",
+        "短牛蒡"
+      ],
+      "nutrition": [
+        "膳食纖維（菊糖）",
+        "鉀",
+        "錳",
+        "鎂"
+      ],
+      "storage": "冷藏 1 週；削皮後立即用水浸泡防氧化；切片可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-120 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-100 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "40-80 元/斤",
+          "note": "將軍產地"
+        },
+        {
+          "region": "東部",
+          "range": "60-110 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:ArctiumLappa1.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-burdock.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "yam": {
+      "id": "yam",
+      "names": {
+        "zh": "山藥",
+        "zh_alt": [
+          "淮山"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "山藥",
+      "family": null,
+      "intro": "薯蕷科薯蕷屬的多年生草本根莖。基隆、南投、台南為主產區，10 月至隔年 2 月為盛產期。塊莖白色或紫色，黏液可生食、刨絲、燉湯。日式山藥泥（とろろ）為經典料理。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "基隆",
+        "南投",
+        "台南"
+      ],
+      "varieties": [
+        "白皮山藥",
+        "紫皮山藥",
+        "陽明山山藥",
+        "日本長芋"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鉀",
+        "維生素 C",
+        "黏液蛋白"
+      ],
+      "storage": "陰涼通風 2 週；削皮後冷藏 3-5 天；切塊可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-200 元/斤",
+          "note": "基隆紫山藥較貴"
+        },
+        {
+          "region": "中部",
+          "range": "80-160 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "80-160 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "100-180 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:YamsatBrixtonMarket.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-yam.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "lotus-root": {
+      "id": "lotus-root",
+      "names": {
+        "zh": "蓮藕",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Nelumbo nucifera"
+      },
+      "wiki_title": "蓮",
+      "family": null,
+      "intro": "蓮科蓮屬的多年生水生植物地下莖。橫切面有多個圓孔是其特色。台南白河、桃園觀音為主要產區，7-12 月為盛產期。蓮藕排骨湯、蓮藕餅、蓮藕粉皆為傳統料理。",
+      "season_months": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台南白河",
+        "桃園觀音"
+      ],
+      "varieties": [
+        "白河蓮藕",
+        "粉藕",
+        "脆藕"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "維生素 C",
+        "鉀",
+        "鐵質"
+      ],
+      "storage": "冷藏 1 週；削皮後立即用醋水浸泡防氧化；切片可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "40-100 元/斤",
+          "note": "白河產地"
+        },
+        {
+          "region": "東部",
+          "range": "60-130 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fleur_de_lotus.jpg",
+        "license": "CC BY-SA 2.0 be",
+        "local": "data/covers/vegetable-lotus-root.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "sugar-cane": {
+      "id": "sugar-cane",
+      "names": {
+        "zh": "甘蔗",
+        "zh_alt": [
+          "紅甘蔗"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "甘蔗",
+      "family": null,
+      "intro": "禾本科甘蔗屬的多年生高大草本。雲林、台南、屏東為主產區，10 月至隔年 3 月為採收期。可榨汁、製糖、烤甘蔗。冬季夜市烤甘蔗汁是經典在地小吃。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "台南",
+        "屏東"
+      ],
+      "varieties": [
+        "紅甘蔗",
+        "白甘蔗",
+        "黑甘蔗"
+      ],
+      "nutrition": [
+        "蔗糖",
+        "鉀",
+        "鈣",
+        "鐵質"
+      ],
+      "storage": "陰涼處 1 週；切段後冷藏 3-5 天；榨汁立即飲用最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-80 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-70 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "20-60 元/把",
+          "note": "產地直送"
+        },
+        {
+          "region": "東部",
+          "range": "30-75 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Saccharum_officinarum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-125.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-sugar-cane.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "water-chestnut": {
+      "id": "water-chestnut",
+      "names": {
+        "zh": "荸薺",
+        "zh_alt": [
+          "馬蹄"
+        ],
+        "en": null,
+        "scientific": "Eleocharis dulcis"
+      },
+      "wiki_title": "荸薺",
+      "family": null,
+      "intro": "莎草科荸薺屬的多年生水生植物的球莖。深褐色外皮包覆白色清脆果肉，味道清甜似水梨。嘉義朴子、屏東為主要產區，11 月至隔年 2 月為盛產期。可生食、切丁入餡（水餃、肉丸）、糖醋。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "嘉義朴子",
+        "屏東"
+      ],
+      "varieties": [
+        "紅皮荸薺",
+        "黑皮荸薺"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "膳食纖維",
+        "鉀",
+        "磷"
+      ],
+      "storage": "冷藏 1-2 週；削皮後立即食用或冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-130 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-110 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "40-90 元/斤",
+          "note": "朴子產地"
+        },
+        {
+          "region": "東部",
+          "range": "60-120 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eleocharis_dulcis_Blanco1.15.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-water-chestnut.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "arrowhead": {
+      "id": "arrowhead",
+      "names": {
+        "zh": "慈姑",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Sagittaria sagittifolia"
+      },
+      "wiki_title": "慈姑",
+      "family": null,
+      "intro": "澤瀉科慈姑屬的多年生水生植物的球莖。新竹、苗栗有少量栽培，12 月至隔年 2 月為產季。客家料理「慈姑燒肉」最具代表性，過年期間特別熱門。",
+      "season_months": [
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "新竹",
+        "苗栗"
+      ],
+      "varieties": [
+        "白慈姑",
+        "紫慈姑"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鉀",
+        "磷",
+        "維生素 B"
+      ],
+      "storage": "冷藏 1 週；削皮後立即食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-200 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "80-180 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "80-180 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "100-200 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:SagittariaSagittifoliaLeaves.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-arrowhead.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "loofah": {
+      "id": "loofah",
+      "names": {
+        "zh": "絲瓜",
+        "zh_alt": [
+          "菜瓜"
+        ],
+        "en": null,
+        "scientific": "Luffa aegyptiaca"
+      },
+      "wiki_title": "絲瓜",
+      "family": null,
+      "intro": "葫蘆科絲瓜屬的一年生攀緣草本。果實長條形綠色，肉質嫩滑帶淡甜。全台廣泛栽培，4-10 月為盛產期。絲瓜麵線、蛤蜊絲瓜湯、絲瓜炒蛋皆為夏日經典。乾燥老化果則是天然絲瓜布。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "長絲瓜",
+        "圓絲瓜",
+        "稜角絲瓜（澎湖）"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "膳食纖維",
+        "鉀",
+        "水分"
+      ],
+      "storage": "冷藏 1 週；切後立即食用；老化後可作絲瓜布。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Luffa_aegyptica.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-loofah.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bitter-melon": {
+      "id": "bitter-melon",
+      "names": {
+        "zh": "苦瓜",
+        "zh_alt": [
+          "涼瓜"
+        ],
+        "en": null,
+        "scientific": "Momordica charantia"
+      },
+      "wiki_title": "苦瓜",
+      "family": null,
+      "intro": "葫蘆科苦瓜屬的一年生攀緣草本。表面凹凸不平、苦味為其特色。屏東、高雄為主產區，4-10 月為盛產期。苦瓜排骨湯、鳳梨苦瓜雞、涼拌苦瓜，是台灣消暑名菜。可降火氣、改善血糖。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "屏東",
+        "高雄"
+      ],
+      "varieties": [
+        "白玉苦瓜",
+        "綠苦瓜",
+        "山苦瓜",
+        "翠綠苦瓜"
+      ],
+      "nutrition": [
+        "苦瓜素",
+        "維生素 C（極高）",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "冷藏 1 週；常溫 3-5 天；切片汆燙可去苦味。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-100 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "35-90 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "30-80 元/斤",
+          "note": "產地直送"
+        },
+        {
+          "region": "東部",
+          "range": "40-90 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Bitter_Gourd_FRD_7956.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-bitter-melon.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "winter-melon": {
+      "id": "winter-melon",
+      "names": {
+        "zh": "冬瓜",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "冬瓜",
+      "family": null,
+      "intro": "葫蘆科冬瓜屬的一年生攀緣草本。果實巨大可達 10 公斤以上，外皮覆白霜得名「冬瓜」。雲林、嘉義、屏東為主產區，5-10 月為盛產期。冬瓜茶、冬瓜排骨湯、冬瓜封肉皆人氣料理。",
+      "season_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "嘉義",
+        "屏東"
+      ],
+      "varieties": [
+        "大冬瓜",
+        "黑皮冬瓜",
+        "灰皮冬瓜"
+      ],
+      "nutrition": [
+        "水分（96%）",
+        "鉀",
+        "維生素 C",
+        "膳食纖維"
+      ],
+      "storage": "整顆陰涼處可放數月；切後冷藏 1 週；冷凍可保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "20-50 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "15-40 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "15-40 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "20-50 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E5%86%AC%E7%93%9C%E6%9E%9C%E5%AF%A6.jpg",
+        "license": "CC0",
+        "local": "data/covers/vegetable-winter-melon.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "pumpkin": {
+      "id": "pumpkin",
+      "names": {
+        "zh": "南瓜",
+        "zh_alt": [
+          "金瓜"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "南瓜",
+      "family": null,
+      "intro": "葫蘆科南瓜屬的一年生草本。果實橙紅或墨綠色、肉質金黃。屏東、雲林、花蓮為主產區，3-10 月為盛產期。南瓜濃湯、南瓜飯、南瓜餅、南瓜派皆人氣料理。萬聖節必備裝飾。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "屏東",
+        "雲林",
+        "花蓮"
+      ],
+      "varieties": [
+        "東昇南瓜",
+        "栗子南瓜",
+        "金瓜",
+        "木瓜形南瓜"
+      ],
+      "nutrition": [
+        "β-胡蘿蔔素",
+        "維生素 A",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "陰涼通風 1-2 個月；切後冷藏 3-5 天；蒸熟可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cucurbita_pepo_small_edible_mini_baby_pumpkins.jpg",
+        "license": "CC BY-SA 2.0",
+        "local": "data/covers/vegetable-pumpkin.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "cucumber": {
+      "id": "cucumber",
+      "names": {
+        "zh": "大黃瓜",
+        "zh_alt": [
+          "刺瓜"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "黃瓜",
+      "family": null,
+      "intro": "葫蘆科黃瓜屬的一年生攀緣草本，果型較大、表皮粗糙。台灣全島栽培，4-10 月為盛產期。涼拌大黃瓜、大黃瓜燉湯、夏日清涼食材。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "刺瓜",
+        "本地大黃瓜",
+        "白皮大黃瓜"
+      ],
+      "nutrition": [
+        "水分（96%）",
+        "維生素 K",
+        "鉀",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1 週；切後立即食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "20-50 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "15-40 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "15-40 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "20-50 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cucumis_sativus1.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-cucumber.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "cucumber-small": {
+      "id": "cucumber-small",
+      "names": {
+        "zh": "小黃瓜",
+        "zh_alt": [
+          "花胡瓜"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "黃瓜",
+      "family": null,
+      "intro": "葫蘆科黃瓜屬的細長品種，又稱「花胡瓜」。台灣全島栽培，3-11 月皆有產出。涼拌、生食、醃漬、便當配菜皆適合。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "小黃瓜",
+        "花胡瓜",
+        "醃漬黃瓜"
+      ],
+      "nutrition": [
+        "水分（95%）",
+        "維生素 K",
+        "鉀",
+        "葉酸"
+      ],
+      "storage": "冷藏 1 週；不冷凍；切後立即食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cucumis_sativus1.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-cucumber-small.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "zucchini": {
+      "id": "zucchini",
+      "names": {
+        "zh": "櫛瓜",
+        "zh_alt": [
+          "夏南瓜"
+        ],
+        "en": null,
+        "scientific": "南瓜属 美洲南瓜"
+      },
+      "wiki_title": "西葫蘆",
+      "family": null,
+      "intro": "葫蘆科南瓜屬的夏南瓜，外型似大型小黃瓜但綠色或黃色。台灣全島栽培，3-10 月為盛產期。義大利料理、西班牙烘蛋必備食材。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "綠櫛瓜",
+        "黃櫛瓜",
+        "圓櫛瓜"
+      ],
+      "nutrition": [
+        "水分",
+        "維生素 C",
+        "鉀",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1 週；不冷凍；切後立即食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-100 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "35-80 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "35-80 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "40-90 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:CSA-Striped-Zucchini.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-zucchini.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chayote": {
+      "id": "chayote",
+      "names": {
+        "zh": "佛手瓜",
+        "zh_alt": [
+          "龍鬚菜的果",
+          "隼人瓜"
+        ],
+        "en": null,
+        "scientific": "Sicyos edulis"
+      },
+      "wiki_title": "佛手瓜",
+      "family": null,
+      "intro": "葫蘆科佛手瓜屬的多年生攀緣草本。果實表皮淡綠、內含一顆大型扁平種子。南投、嘉義為主產區，9-4 月為盛產期。可炒、煮湯、涼拌、燉肉。豬大骨佛手瓜湯為經典料理。",
+      "season_months": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投",
+        "嘉義"
+      ],
+      "varieties": [
+        "綠皮佛手瓜",
+        "白皮佛手瓜"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "葉酸",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "冷藏 1-2 週；不發芽即可食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/斤",
+          "note": "南投產地"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-55 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sechium_edule_dsc07767.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-chayote.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chayote-shoot": {
+      "id": "chayote-shoot",
+      "names": {
+        "zh": "龍鬚菜",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Sicyos edulis"
+      },
+      "wiki_title": "佛手瓜",
+      "family": null,
+      "intro": "葫蘆科佛手瓜屬植物的嫩梢與卷鬚，俗稱「龍鬚菜」。南投仁愛、苗栗為主產區，3-11 月為盛產期。汆燙拌蒜末、蒜炒最家常。是夏季高山高麗菜以外重要的高山蔬菜。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投仁愛",
+        "苗栗"
+      ],
+      "varieties": [
+        "龍鬚菜（佛手瓜嫩梢）"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 C",
+        "鈣",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 3-5 天；當天料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sechium_edule_dsc07767.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-chayote-shoot.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "fuzzy-melon": {
+      "id": "fuzzy-melon",
+      "names": {
+        "zh": "毛瓜",
+        "zh_alt": [
+          "節瓜"
+        ],
+        "en": null,
+        "scientific": "Benincasa hispida"
+      },
+      "wiki_title": "節瓜",
+      "family": null,
+      "intro": "葫蘆科冬瓜屬的小型變種，外皮覆細毛。全台栽培，5-10 月為盛產期。多用於煮湯、清炒，是廣式煲湯常見食材。",
+      "season_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "毛冬瓜",
+        "節瓜"
+      ],
+      "nutrition": [
+        "水分",
+        "鉀",
+        "維生素 C",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1 週；切後立即食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "20-50 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "20-50 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "25-55 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E7%AF%80%E7%93%9C_Benincasa_hipida_v_chieh-qua_-%E9%A6%99%E6%B8%AF%E5%98%89%E9%81%93%E7%90%86%E8%BE%B2%E5%A0%B4_Kadoorie_Farm%2C_Hong_Kong-_%289213322495%29.jpg",
+        "license": "CC BY-SA 2.0",
+        "local": "data/covers/vegetable-fuzzy-melon.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "snake-gourd": {
+      "id": "snake-gourd",
+      "names": {
+        "zh": "蛇瓜",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Trichosanthes cucumerina"
+      },
+      "wiki_title": "蛇瓜",
+      "family": null,
+      "intro": "葫蘆科栝樓屬的一年生攀緣草本。果實長條彎曲如蛇而得名，可達 1-2 公尺。全台零星栽培，5-9 月為盛產期，市場較少見。",
+      "season_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台零星"
+      ],
+      "varieties": [
+        "蛇瓜",
+        "白蛇瓜"
+      ],
+      "nutrition": [
+        "水分",
+        "維生素 C",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 5-7 天；切後立即食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/斤",
+          "note": "罕見"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "40-80 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Trichosanthes_cucumerina_var._anguina_compose.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-snake-gourd.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bottle-gourd": {
+      "id": "bottle-gourd",
+      "names": {
+        "zh": "葫蘆瓜",
+        "zh_alt": [
+          "蒲瓜",
+          "扁蒲"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "葫蘆瓜",
+      "family": null,
+      "intro": "葫蘆科葫蘆屬的一年生攀緣草本。果實形狀多變，從圓球到長頸都有。全台栽培，5-9 月為盛產期。煮湯、清炒、入餡皆適合。乾燥外殼可作為傳統葫蘆瓢、樂器。",
+      "season_months": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "扁蒲",
+        "長頸葫蘆",
+        "圓葫蘆"
+      ],
+      "nutrition": [
+        "水分",
+        "維生素 C",
+        "鉀",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1 週；切後立即食用；乾燥處理可長期保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Courge_encore_verte.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-bottle-gourd.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "eggplant": {
+      "id": "eggplant",
+      "names": {
+        "zh": "茄子",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Solanum melongena"
+      },
+      "wiki_title": "茄子",
+      "family": null,
+      "intro": "茄科茄屬的一年生草本。台灣常見品種為長條形紫黑色，亦有圓形、紫白色品種。屏東、高雄、台南為主產區，4-10 月為盛產期。麻婆茄子、紅燒茄子、燒烤茄子、義式茄子千層皆人氣料理。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "屏東",
+        "高雄",
+        "台南"
+      ],
+      "varieties": [
+        "長茄子",
+        "圓茄",
+        "紫白茄",
+        "日本茄"
+      ],
+      "nutrition": [
+        "花青素（紫皮）",
+        "膳食纖維",
+        "鉀",
+        "錳"
+      ],
+      "storage": "冷藏 5-7 天；不冷凍；切後立即用鹽水或檸檬水浸泡防氧化。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "30-65 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "40-75 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_%281%29.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-eggplant.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "tomato-cooking": {
+      "id": "tomato-cooking",
+      "names": {
+        "zh": "牛番茄",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Solanum lycopersicum"
+      },
+      "wiki_title": "番茄",
+      "family": null,
+      "intro": "茄科番茄屬的料理用大型品種。台中、雲林為主要產區，11 月至隔年 5 月為盛產期。番茄炒蛋、番茄牛肉湯、番茄紅醬義大利麵皆萬用。料理時加熱可釋放茄紅素。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中",
+        "雲林"
+      ],
+      "varieties": [
+        "黑柿仔",
+        "桃太郎",
+        "牛番茄",
+        "義大利番茄"
+      ],
+      "nutrition": [
+        "茄紅素",
+        "維生素 C",
+        "鉀",
+        "葉酸"
+      ],
+      "storage": "常溫熟成；冷藏會降低風味；建議常溫保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤",
+          "note": "台中產地"
+        },
+        {
+          "region": "南部",
+          "range": "30-65 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "35-70 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-tomato-cooking.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bell-pepper": {
+      "id": "bell-pepper",
+      "names": {
+        "zh": "青椒",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Capsicum annuum"
+      },
+      "wiki_title": "甜椒",
+      "family": null,
+      "intro": "茄科辣椒屬的栽培品種。果實鈴鐺形綠色，採未熟果，沒有辣味。南投、嘉義為主產區，全年皆可生產。青椒炒肉絲、青椒鑲肉皆經典料理。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投",
+        "嘉義"
+      ],
+      "varieties": [
+        "青椒",
+        "本地青椒"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 A",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "冷藏 1-2 週；切後立即食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "40-75 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Green%2C_yellow_and_red_bell_peppers.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-bell-pepper.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "capsicum": {
+      "id": "capsicum",
+      "names": {
+        "zh": "彩椒",
+        "zh_alt": [
+          "甜椒",
+          "燈籠椒"
+        ],
+        "en": null,
+        "scientific": "Capsicum annuum"
+      },
+      "wiki_title": "甜椒",
+      "family": null,
+      "intro": "茄科辣椒屬的甜椒成熟果。紅、橙、黃、紫等色彩繽紛，糖度比青椒高。南投國姓、苗栗大湖為主產區，全年皆有生產。生食沙拉、烤、炒、做盅鑲肉皆適合。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投國姓",
+        "苗栗大湖"
+      ],
+      "varieties": [
+        "紅椒",
+        "橙椒",
+        "黃椒",
+        "紫椒",
+        "巧克力椒"
+      ],
+      "nutrition": [
+        "維生素 C（極高）",
+        "維生素 A",
+        "膳食纖維",
+        "葉酸"
+      ],
+      "storage": "冷藏 1-2 週；切後立即食用；烤過冷凍可保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤",
+          "note": "國姓產地"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-140 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Green%2C_yellow_and_red_bell_peppers.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-capsicum.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chili": {
+      "id": "chili",
+      "names": {
+        "zh": "辣椒",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "辣椒",
+      "family": null,
+      "intro": "茄科辣椒屬的一年生草本。台南、屏東為主產區，全年皆有生產。台灣常見從不辣到極辣多樣品種。剝皮辣椒、辣椒醬、麻婆豆腐、四川料理都需要。辣度由辣椒素含量決定。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台南",
+        "屏東"
+      ],
+      "varieties": [
+        "朝天椒",
+        "本地紅椒",
+        "雞心椒",
+        "墨西哥辣椒",
+        "鬼椒"
+      ],
+      "nutrition": [
+        "辣椒素",
+        "維生素 C",
+        "維生素 A",
+        "鉀"
+      ],
+      "storage": "冷藏 2-3 週；冷凍可保存 6 個月；醃漬可長期保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "40-100 元/斤",
+          "note": "產地直送"
+        },
+        {
+          "region": "東部",
+          "range": "60-140 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-chili.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "okra": {
+      "id": "okra",
+      "names": {
+        "zh": "秋葵",
+        "zh_alt": [
+          "羊角豆"
+        ],
+        "en": null,
+        "scientific": "Abelmoschus esculentus"
+      },
+      "wiki_title": "秋葵",
+      "family": null,
+      "intro": "錦葵科秋葵屬的一年生草本。果實五角星形綠色或紅色，內含黏液。屏東、高雄為主產區，4-10 月為盛產期。汆燙拌柴魚醬油、涼拌、入味噌湯，黏液可助消化。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "屏東",
+        "高雄"
+      ],
+      "varieties": [
+        "綠秋葵",
+        "紅秋葵",
+        "圓秋葵"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "維生素 C",
+        "葉酸",
+        "鉀"
+      ],
+      "storage": "冷藏 1 週；不冷凍；汆燙後可冷藏。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-130 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-110 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "40-90 元/斤",
+          "note": "屏東產地"
+        },
+        {
+          "region": "東部",
+          "range": "60-120 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Okra_Aug_25_2012.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-okra.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "corn-sweet": {
+      "id": "corn-sweet",
+      "names": {
+        "zh": "玉米",
+        "zh_alt": [
+          "甜玉米"
+        ],
+        "en": null,
+        "scientific": "Zea mays"
+      },
+      "wiki_title": "玉米",
+      "family": null,
+      "intro": "禾本科玉蜀黍屬的一年生草本。果穗黃色或彩色，糖度高。雲林、嘉義、台南為主產區，3-5 月與 11-2 月為盛產期。煮玉米、烤玉米、玉米濃湯、玉米飯皆人氣料理。",
+      "season_months": [
+        3,
+        4,
+        5,
+        11,
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "嘉義",
+        "台南"
+      ],
+      "varieties": [
+        "黃水果玉米",
+        "彩色玉米",
+        "Honey Bantam"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "維生素 B群",
+        "葉黃素",
+        "鉀"
+      ],
+      "storage": "冷藏 3-5 天；採收後糖分快速轉澱粉，建議盡快食用；汆燙後可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/斤",
+          "note": "雲林產地"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-55 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-corn-sweet.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "corn-waxy": {
+      "id": "corn-waxy",
+      "names": {
+        "zh": "糯米玉米",
+        "zh_alt": [
+          "糯玉米"
+        ],
+        "en": null,
+        "scientific": "Zea mays"
+      },
+      "wiki_title": "玉米",
+      "family": null,
+      "intro": "禾本科玉蜀黍屬的糯性玉米品種，澱粉含量高、口感較黏軟。台中、雲林為主產區，3-5 月與 11-2 月為盛產期。蒸食、烤、煮湯皆宜，是台灣特色品種。",
+      "season_months": [
+        3,
+        4,
+        5,
+        11,
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中",
+        "雲林"
+      ],
+      "varieties": [
+        "紫糯玉米",
+        "白糯玉米",
+        "黃糯玉米"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "維生素 B群",
+        "鉀",
+        "鎂"
+      ],
+      "storage": "冷藏 3-5 天；採收後盡快食用；蒸熟可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-corn-waxy.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "green-bean": {
+      "id": "green-bean",
+      "names": {
+        "zh": "四季豆",
+        "zh_alt": [
+          "菜豆"
+        ],
+        "en": null,
+        "scientific": "Phaseolus vulgaris"
+      },
+      "wiki_title": "四季豆",
+      "family": null,
+      "intro": "豆科菜豆屬的一年生草本。豆莢綠色嫩脆，連豆莢一起食用。南投、苗栗為主產區，1-5 月與 9-12 月為盛產期。清炒、涼拌、燉煮皆適合，是便當常見蔬菜。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投",
+        "苗栗"
+      ],
+      "varieties": [
+        "四季豆",
+        "敏豆",
+        "美國四季豆"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "維生素 K",
+        "葉酸",
+        "鐵質"
+      ],
+      "storage": "冷藏 1 週；汆燙後可冷凍 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/斤",
+          "note": "南投產地"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "40-75 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Snijboon_peulen_Phaseolus_vulgaris.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-green-bean.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "snow-pea": {
+      "id": "snow-pea",
+      "names": {
+        "zh": "豌豆",
+        "zh_alt": [
+          "荷蘭豆"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "豌豆",
+      "family": null,
+      "intro": "豆科豌豆屬的一年生草本。豆莢扁平嫩脆，連豆莢食用。雲林、彰化為主產區，11 月至隔年 4 月為盛產期。清炒、汆燙、入湯皆鮮甜，西餐常見配菜。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化"
+      ],
+      "varieties": [
+        "荷蘭豆",
+        "甜豆",
+        "豌豆莢"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "葉酸",
+        "膳食纖維",
+        "蛋白質"
+      ],
+      "storage": "冷藏 1 週；汆燙後可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-140 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Illustration_Pisum_sativum0.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-snow-pea.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "edamame": {
+      "id": "edamame",
+      "names": {
+        "zh": "毛豆",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Glycine max"
+      },
+      "wiki_title": "大豆",
+      "family": null,
+      "intro": "豆科大豆屬的青色未熟豆莢。屏東、高雄、嘉義為主產區，10 月至隔年 5 月為盛產期。台灣外銷日本毛豆量大，鹽水毛豆是經典下酒小菜。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "屏東",
+        "高雄",
+        "嘉義"
+      ],
+      "varieties": [
+        "高雄 9 號",
+        "台農 1 號",
+        "黑毛豆"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "葉酸",
+        "膳食纖維",
+        "維生素 K"
+      ],
+      "storage": "冷藏 3-5 天；汆燙後可冷藏 1 週或冷凍 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-100 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "35-90 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "30-80 元/斤",
+          "note": "屏東產地"
+        },
+        {
+          "region": "東部",
+          "range": "40-90 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Soybean.USDA.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-edamame.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "long-bean": {
+      "id": "long-bean",
+      "names": {
+        "zh": "長豆",
+        "zh_alt": [
+          "豇豆",
+          "菜豆仔"
+        ],
+        "en": null,
+        "scientific": "Vigna unguiculata"
+      },
+      "wiki_title": "豇豆",
+      "family": null,
+      "intro": "豆科豇豆屬的一年生攀緣草本。豆莢長條形可達 30-60 公分，俗稱「菜豆仔」。屏東、高雄為主產區，4-10 月為盛產期。清炒、滷、涼拌皆適合，台菜餐桌常客。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "屏東",
+        "高雄"
+      ],
+      "varieties": [
+        "白豇豆",
+        "紅豇豆",
+        "綠豇豆"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "蛋白質",
+        "鉀",
+        "葉酸"
+      ],
+      "storage": "冷藏 1 週；汆燙後可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "20-50 元/斤",
+          "note": "產地直送"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vigna_unguiculata_Blanco2.286.png",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-long-bean.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "lima-bean": {
+      "id": "lima-bean",
+      "names": {
+        "zh": "皇帝豆",
+        "zh_alt": [
+          "萊豆"
+        ],
+        "en": null,
+        "scientific": "Phaseolus lunatus"
+      },
+      "wiki_title": "萊豆",
+      "family": null,
+      "intro": "豆科菜豆屬的一年生草本。豆粒扁平肥厚、淡綠色，是台南特色蔬菜。11 月至隔年 3 月為盛產期。皇帝豆封肉、皇帝豆排骨湯為經典料理。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台南"
+      ],
+      "varieties": [
+        "皇帝豆",
+        "白皇帝豆"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "膳食纖維",
+        "鐵質",
+        "葉酸"
+      ],
+      "storage": "冷藏 1 週；汆燙後可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "40-100 元/斤",
+          "note": "台南產地"
+        },
+        {
+          "region": "東部",
+          "range": "60-140 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Phaseolus_lunatus_Blanco2.369-cropped.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-lima-bean.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "pea-shoot": {
+      "id": "pea-shoot",
+      "names": {
+        "zh": "豌豆苗",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "豌豆",
+      "family": null,
+      "intro": "豆科豌豆屬的豌豆嫩芽與葉。全台栽培，11 月至隔年 4 月為盛產期。柔嫩清甜、鮮綠色澤，蒜末快炒最簡單美味。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "豌豆苗",
+        "豆苗"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "維生素 C",
+        "葉酸",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 3-5 天；不耐久放；當餐料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "40-80 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Illustration_Pisum_sativum0.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-pea-shoot.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "yard-long-bean": {
+      "id": "yard-long-bean",
+      "names": {
+        "zh": "醜豆",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Vigna unguiculata"
+      },
+      "wiki_title": "豇豆",
+      "family": null,
+      "intro": "豆科豇豆屬的一年生攀緣草本，又稱「醜豆」。屏東為主產區，4-10 月為盛產期。比一般長豆纖維多、口感扎實。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "屏東"
+      ],
+      "varieties": [
+        "醜豆",
+        "粗豇豆"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "蛋白質",
+        "鉀"
+      ],
+      "storage": "冷藏 1 週；汆燙後可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "20-50 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vigna_unguiculata_Blanco2.286.png",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-yard-long-bean.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "winged-bean": {
+      "id": "winged-bean",
+      "names": {
+        "zh": "翼豆",
+        "zh_alt": [
+          "四角豆"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "翼豆",
+      "family": null,
+      "intro": "豆科翼豆屬的一年生攀緣草本。豆莢有四個翼狀邊緣，故又稱「四角豆」。南部少量栽培，9-12 月為盛產期，市場較少見。",
+      "season_months": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南部"
+      ],
+      "varieties": [
+        "翼豆",
+        "四角豆"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "膳食纖維",
+        "鐵質",
+        "鈣"
+      ],
+      "storage": "冷藏 1 週；汆燙後可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-130 元/斤",
+          "note": "罕見"
+        },
+        {
+          "region": "中部",
+          "range": "50-110 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "40-90 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-130 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Psophocarpus_tetragonolobus_Blanco2.293.png",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-winged-bean.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "cauliflower": {
+      "id": "cauliflower",
+      "names": {
+        "zh": "花椰菜",
+        "zh_alt": [
+          "白花菜"
+        ],
+        "en": null,
+        "scientific": "Brassica oleracea"
+      },
+      "wiki_title": "花椰菜",
+      "family": null,
+      "intro": "十字花科蕓薹屬的二年生草本。乳白色花球緊密集生，是甘藍變種。雲林、彰化為主產區，11 月至隔年 3 月為盛產期。清炒、咖哩、奶油焗烤皆適合。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化"
+      ],
+      "varieties": [
+        "白花椰菜",
+        "羅馬花椰",
+        "綠花椰（青花菜）的近親"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 K",
+        "膳食纖維",
+        "葉酸"
+      ],
+      "storage": "冷藏 1 週；汆燙後可冷凍 3 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/顆"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/顆"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/顆"
+        },
+        {
+          "region": "東部",
+          "range": "40-75 元/顆"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_Cauliflowers_in_Yuen_Long.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-cauliflower.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "broccoli": {
+      "id": "broccoli",
+      "names": {
+        "zh": "青花菜",
+        "zh_alt": [
+          "西蘭花",
+          "綠花椰"
+        ],
+        "en": null,
+        "scientific": "Brassica oleracea"
+      },
+      "wiki_title": "青花菜",
+      "family": "作物發展科",
+      "intro": "十字花科蕓薹屬的青色花椰菜。深綠色花球富含營養。雲林、彰化為主產區，11 月至隔年 3 月為盛產期。清炒、汆燙、奶油焗烤、義式料理皆適合，被視為健康食材。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化"
+      ],
+      "varieties": [
+        "青花菜",
+        "西蘭花",
+        "綠花椰",
+        "羅馬花椰菜"
+      ],
+      "nutrition": [
+        "維生素 C（極高）",
+        "維生素 K",
+        "葉酸",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1 週；汆燙後可冷凍 3-6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/顆"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/顆"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/顆"
+        },
+        {
+          "region": "東部",
+          "range": "40-75 元/顆"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Broccoli_bunches.jpg",
+        "license": "GFDL 1.2",
+        "local": "data/covers/vegetable-broccoli.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "daylily-flower": {
+      "id": "daylily-flower",
+      "names": {
+        "zh": "金針",
+        "zh_alt": [
+          "金針花",
+          "萱草"
+        ],
+        "en": null,
+        "scientific": "Hemerocallis fulva"
+      },
+      "wiki_title": "萱草",
+      "family": null,
+      "intro": "阿福花科萱草屬的多年生草本花蕾。花蓮六十石山、赤科山、台東太麻里為主產區，7-9 月為產季。新鮮金針可炒蛋、炒肉絲，乾燥金針則是傳統湯料（金針排骨湯）。**鮮金針未充分加熱可能引起中毒**。",
+      "season_months": [
+        7,
+        8,
+        9
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "花蓮六十石山",
+        "赤科山",
+        "台東太麻里"
+      ],
+      "varieties": [
+        "新鮮金針",
+        "乾燥金針",
+        "金針花田"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鐵質",
+        "維生素 A",
+        "維生素 C"
+      ],
+      "storage": "鮮金針冷藏 2-3 天並充分加熱；乾燥後密封 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-300 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "80-260 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "100-280 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-200 元/斤",
+          "note": "六十石山產地"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Botanical_Magazine%2C_Plate_64_%28Volume_2%2C_1788%29.png",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-daylily-flower.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "banana-flower": {
+      "id": "banana-flower",
+      "names": {
+        "zh": "香蕉花",
+        "zh_alt": [
+          "蕉花"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "香蕉",
+      "family": null,
+      "intro": "芭蕉科芭蕉屬的香蕉花苞。紫紅色苞片包覆嫩花序。南投、屏東為主要產區，全年皆可採收。原住民傳統料理常見，可清炒、煮湯、做沙拉。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投",
+        "屏東"
+      ],
+      "varieties": [
+        "香蕉花苞"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鉀",
+        "維生素 C"
+      ],
+      "storage": "冷藏 5-7 天；切後立即用檸檬水浸泡防氧化。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-130 元/個",
+          "note": "罕見"
+        },
+        {
+          "region": "中部",
+          "range": "50-110 元/個"
+        },
+        {
+          "region": "南部",
+          "range": "40-90 元/個"
+        },
+        {
+          "region": "東部",
+          "range": "60-130 元/個"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_06_TropicalIslands_IMG_2170.jpg",
+        "license": "GFDL 1.2",
+        "local": "data/covers/vegetable-banana-flower.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "pumpkin-flower": {
+      "id": "pumpkin-flower",
+      "names": {
+        "zh": "南瓜花",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "南瓜",
+      "family": null,
+      "intro": "葫蘆科南瓜屬植物的雄花，可食用。全台栽培，4-8 月為盛產期。義式料理常見：油炸南瓜花、南瓜花鑲起司，是地中海風味。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "南瓜雄花"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 C",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 2-3 天；當天料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "50-100 元/把",
+          "note": "罕見"
+        },
+        {
+          "region": "中部",
+          "range": "40-80 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "40-80 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "50-100 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cucurbita_pepo_small_edible_mini_baby_pumpkins.jpg",
+        "license": "CC BY-SA 2.0",
+        "local": "data/covers/vegetable-pumpkin-flower.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "shiitake": {
+      "id": "shiitake",
+      "names": {
+        "zh": "香菇",
+        "zh_alt": [
+          "冬菇",
+          "花菇"
+        ],
+        "en": null,
+        "scientific": "Lentinula edodes"
+      },
+      "wiki_title": "香菇",
+      "family": null,
+      "intro": "蘑菇科香菇屬的食用菌。新鮮或乾燥皆可，是中式料理重要食材。南投埔里、台中新社為主要產區。香菇雞湯、紅燒香菇、香菇炒青菜皆經典料理。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投埔里",
+        "台中新社"
+      ],
+      "varieties": [
+        "乾香菇",
+        "鮮香菇",
+        "花菇",
+        "冬菇"
+      ],
+      "nutrition": [
+        "維生素 D",
+        "膳食纖維",
+        "硒",
+        "B 群"
+      ],
+      "storage": "鮮香菇冷藏 1 週；乾香菇密封陰涼處 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤鮮",
+          "note": "乾香菇較貴"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤",
+          "note": "新社產地"
+        },
+        {
+          "region": "南部",
+          "range": "60-140 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "70-150 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shiitakegrowing.jpg",
+        "license": "CC BY 2.0",
+        "local": "data/covers/vegetable-shiitake.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "enoki": {
+      "id": "enoki",
+      "names": {
+        "zh": "金針菇",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "金針菇",
+      "family": null,
+      "intro": "口蘑科金針菇屬的食用菌。細長白色菌柄，全年人工栽培全年可購得。火鍋、炒、煮湯、燒烤皆適合。台中新社、南投為主要生產區。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中新社",
+        "南投"
+      ],
+      "varieties": [
+        "白金針菇",
+        "黃金針菇"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "B 群",
+        "鉀",
+        "鋅"
+      ],
+      "storage": "冷藏 1 週；不冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "20-40 元/包"
+        },
+        {
+          "region": "中部",
+          "range": "15-35 元/包",
+          "note": "新社產地"
+        },
+        {
+          "region": "南部",
+          "range": "20-40 元/包"
+        },
+        {
+          "region": "東部",
+          "range": "20-40 元/包"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flammulina_velutipes_%28Enokitake%2C_winter_mushroom%29.jpg",
+        "license": "CC BY-SA 2.0",
+        "local": "data/covers/vegetable-enoki.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "king-oyster": {
+      "id": "king-oyster",
+      "names": {
+        "zh": "杏鮑菇",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "杏鮑菇",
+      "family": null,
+      "intro": "側耳科側耳屬的食用菌。菌柄粗壯肥大、口感類似杏仁與鮑魚，故名「杏鮑菇」。全年栽培。烤、炒、紅燒、做菇排（素食），用途廣泛。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中新社",
+        "南投"
+      ],
+      "varieties": [
+        "杏鮑菇"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "B 群",
+        "蛋白質",
+        "鉀"
+      ],
+      "storage": "冷藏 1-2 週；不冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "50-100 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "40-80 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "40-80 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "50-100 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pleurotus_eryngii.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-king-oyster.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "button-mushroom": {
+      "id": "button-mushroom",
+      "names": {
+        "zh": "洋菇",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "洋菇",
+      "family": null,
+      "intro": "蘑菇科蘑菇屬的食用菌。台灣俗稱「白蘑菇」「鈕扣菇」。全年人工栽培。義式料理、奶油白醬、披薩配料、生菜沙拉皆適合。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中",
+        "彰化"
+      ],
+      "varieties": [
+        "白洋菇",
+        "褐洋菇（Cremini）",
+        "波特菇"
+      ],
+      "nutrition": [
+        "B 群",
+        "硒",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "冷藏 1 週；用紙袋包裹保鮮；不水洗存放。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-140 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Button_mushroom_in_Yuen_Long.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-button-mushroom.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bunashimeji": {
+      "id": "bunashimeji",
+      "names": {
+        "zh": "鴻禧菇",
+        "zh_alt": [
+          "本菇"
+        ],
+        "en": null,
+        "scientific": "Lyophyllum shimeji"
+      },
+      "wiki_title": "玉蕈離褶傘",
+      "family": null,
+      "intro": "口蘑科離褶傘屬的食用菌，俗稱「鴻禧菇」「本菇」。圓頂傘狀、菌柄修長。全年栽培。日式料理常用，火鍋、燒烤、炒物皆適合。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中新社"
+      ],
+      "varieties": [
+        "褐鴻禧菇",
+        "白鴻禧菇"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "B 群",
+        "鉀",
+        "胺基酸"
+      ],
+      "storage": "冷藏 1 週；不冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/包"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/包",
+          "note": "新社產地"
+        },
+        {
+          "region": "南部",
+          "range": "30-55 元/包"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/包"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Honshimeji.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-bunashimeji.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03",
+      "wiki_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Honshimeji.jpg",
+      "wiki_image": "Honshimeji.jpg"
+    },
+    "maitake": {
+      "id": "maitake",
+      "names": {
+        "zh": "舞菇",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "舞茸",
+      "family": null,
+      "intro": "薄孔菌科樹花屬的食用菌。菌蓋層層疊疊如花朵，是日本料理常用「舞茸」。台中新社有栽培。火鍋、燒烤、炒、湯皆鮮美，被視為養生食材。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中新社"
+      ],
+      "varieties": [
+        "舞菇",
+        "灰樹花"
+      ],
+      "nutrition": [
+        "β-葡聚醣",
+        "維生素 D",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "冷藏 1 週；冷凍可保存 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-220 元/包"
+        },
+        {
+          "region": "中部",
+          "range": "80-200 元/包"
+        },
+        {
+          "region": "南部",
+          "range": "100-220 元/包"
+        },
+        {
+          "region": "東部",
+          "range": "100-220 元/包"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eikhaas.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-maitake.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "oyster-mushroom": {
+      "id": "oyster-mushroom",
+      "names": {
+        "zh": "秀珍菇",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "平菇",
+      "family": null,
+      "intro": "側耳科側耳屬的小型菇種，菌蓋灰色或白色。台中、南投為主要栽培區，全年皆有。較大的稱「平菇」「鳳尾菇」。清炒、煮湯、做菇排皆適合。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中",
+        "南投"
+      ],
+      "varieties": [
+        "秀珍菇",
+        "鳳尾菇",
+        "平菇"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "膳食纖維",
+        "B 群",
+        "硒"
+      ],
+      "storage": "冷藏 1 週；不冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/包"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/包"
+        },
+        {
+          "region": "南部",
+          "range": "30-65 元/包"
+        },
+        {
+          "region": "東部",
+          "range": "30-70 元/包"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pleurotus_ostreatus_JPG7.jpg",
+        "license": "CC BY 3.0",
+        "local": "data/covers/vegetable-oyster-mushroom.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "white-shimeji": {
+      "id": "white-shimeji",
+      "names": {
+        "zh": "雪白菇",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Lyophyllum shimeji"
+      },
+      "wiki_title": "玉蕈離褶傘",
+      "family": null,
+      "intro": "口蘑科離褶傘屬的雪白色品系，與鴻禧菇近親。全年栽培，全白色適合各式料理。可代替鴻禧菇用於火鍋、炒物、湯品。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中新社"
+      ],
+      "varieties": [
+        "雪白菇",
+        "白鴻禧菇"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "B 群",
+        "鉀"
+      ],
+      "storage": "冷藏 1 週；不冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/包"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/包"
+        },
+        {
+          "region": "南部",
+          "range": "30-55 元/包"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/包"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Honshimeji.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-white-shimeji.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03",
+      "wiki_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Honshimeji.jpg",
+      "wiki_image": "Honshimeji.jpg"
+    },
+    "lions-mane": {
+      "id": "lions-mane",
+      "names": {
+        "zh": "猴頭菇",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "猴頭菇",
+      "family": null,
+      "intro": "齒菌科猴頭菌屬的食用菌。白色球狀如猴頭得名。台灣以太空包栽培，全年皆有。素食料理常見，紅燒猴頭菇、糖醋猴頭菇皆素食代表菜。被視為「四大名菜」之一。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "太空包栽培"
+      ],
+      "varieties": [
+        "新鮮猴頭菇",
+        "乾燥猴頭菇"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "膳食纖維",
+        "B 群",
+        "鉀"
+      ],
+      "storage": "鮮品冷藏 1 週；乾燥密封陰涼處 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-220 元/朵"
+        },
+        {
+          "region": "中部",
+          "range": "80-200 元/朵"
+        },
+        {
+          "region": "南部",
+          "range": "100-220 元/朵"
+        },
+        {
+          "region": "東部",
+          "range": "100-220 元/朵"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Igelstachelbart_Nov_06.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-lions-mane.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "black-fungus": {
+      "id": "black-fungus",
+      "names": {
+        "zh": "黑木耳",
+        "zh_alt": [
+          "雲耳"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "黑木耳",
+      "family": "的唯一科",
+      "intro": "木耳科木耳屬的食用菌，又稱「雲耳」「木耳」。台灣全島栽培，全年皆有。涼拌黑木耳、紅燒、煮湯皆適合。富含膳食纖維，是中式養生食材。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "黑木耳",
+        "雲耳",
+        "毛木耳"
+      ],
+      "nutrition": [
+        "膳食纖維（極高）",
+        "鐵質",
+        "鈣",
+        "B 群"
+      ],
+      "storage": "新鮮冷藏 1 週；乾燥密封陰涼處 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤鮮"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-140 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wood_ear_mushroom_farm.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-black-fungus.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03",
+      "wiki_image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Wood_ear_mushroom_farm.jpg/3840px-Wood_ear_mushroom_farm.jpg",
+      "wiki_image": "Wood_ear_mushroom_farm.jpg"
+    },
+    "white-fungus": {
+      "id": "white-fungus",
+      "names": {
+        "zh": "白木耳",
+        "zh_alt": [
+          "銀耳",
+          "雪耳"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "銀耳",
+      "family": null,
+      "intro": "銀耳科銀耳屬的食用菌，又稱「銀耳」「雪耳」。台灣以太空包栽培。冰糖銀耳、銀耳蓮子湯、銀耳水梨湯皆是養顏美容的傳統甜品。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "太空包栽培"
+      ],
+      "varieties": [
+        "新鮮白木耳",
+        "乾燥白木耳"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "多醣體",
+        "鐵質",
+        "鈣"
+      ],
+      "storage": "新鮮冷藏 1 週；乾燥密封陰涼處 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-220 元/斤鮮"
+        },
+        {
+          "region": "中部",
+          "range": "80-200 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "80-200 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "100-220 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tremella_closeup.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-white-fungus.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "straw-mushroom": {
+      "id": "straw-mushroom",
+      "names": {
+        "zh": "草菇",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Volvariella volvacea"
+      },
+      "wiki_title": "草菇",
+      "family": null,
+      "intro": "光柄菇科小苞腳菇屬的食用菌。常用稻草栽培故得名。台南、屏東為主要產區，4-10 月為盛產期。中式炒物、湯料、罐頭加工皆常見。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台南",
+        "屏東"
+      ],
+      "varieties": [
+        "草菇"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "B 群",
+        "硒",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 3-5 天；不耐久放；罐頭可長期保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-130 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-110 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "40-90 元/斤",
+          "note": "台南產地"
+        },
+        {
+          "region": "東部",
+          "range": "60-120 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:1797_Volvariella_volvacea_Sowerby.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-straw-mushroom.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "green-onion": {
+      "id": "green-onion",
+      "names": {
+        "zh": "青蔥",
+        "zh_alt": [
+          "蔥",
+          "三星蔥"
+        ],
+        "en": null,
+        "scientific": "Allium fistulosum"
+      },
+      "wiki_title": "蔥",
+      "family": null,
+      "intro": "石蒜科蔥屬的多年生草本。宜蘭三星蔥享譽全台，雲林亦為主產區，全年皆可生產。蔥油餅、蔥爆牛肉、蔥燒料理為台灣家常菜必備。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "宜蘭三星",
+        "雲林"
+      ],
+      "varieties": [
+        "三星蔥",
+        "粉蔥",
+        "日蔥",
+        "球莖蔥"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "維生素 C",
+        "膳食纖維",
+        "硫化物"
+      ],
+      "storage": "冷藏 1-2 週；切段冷凍可保存 3 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-100 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "35-90 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "30-80 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-90 元/斤",
+          "note": "三星產地"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Welsh_onion.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-green-onion.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "garlic-shoot": {
+      "id": "garlic-shoot",
+      "names": {
+        "zh": "蒜苗",
+        "zh_alt": [
+          "青蒜"
+        ],
+        "en": null,
+        "scientific": "Allium sativum"
+      },
+      "wiki_title": "蒜",
+      "family": null,
+      "intro": "石蒜科蔥屬的大蒜青苗。雲林、彰化為主要產區，11 月至隔年 3 月為盛產期。蒜苗炒臘肉、蒜苗炒香腸、客家料理常見。比蒜頭風味更柔和。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化"
+      ],
+      "varieties": [
+        "青蒜苗",
+        "白蒜苗"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 A",
+        "膳食纖維",
+        "蒜素"
+      ],
+      "storage": "冷藏 1 週；切段冷凍可保存 3 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "40-80 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Allium_sativum_Woodwill_1793.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-garlic-shoot.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "shallot": {
+      "id": "shallot",
+      "names": {
+        "zh": "紅蔥頭",
+        "zh_alt": [
+          "油蔥"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "紅蔥頭",
+      "family": "醫學百科",
+      "intro": "石蒜科蔥屬的小型鱗莖。雲林、屏東為主要產區，12 月至隔年 3 月為產季。台菜油蔥酥不可或缺，是肉燥、滷肉飯、紅蔥肉的靈魂。",
+      "season_months": [
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "屏東"
+      ],
+      "varieties": [
+        "紅蔥頭",
+        "油蔥"
+      ],
+      "nutrition": [
+        "槲皮素",
+        "維生素 C",
+        "膳食纖維"
+      ],
+      "storage": "陰涼通風 1 個月；剝皮後冷藏 1 週。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-150 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Shallots-Whole.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-shallot.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chinese-chive": {
+      "id": "chinese-chive",
+      "names": {
+        "zh": "韭菜",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Allium tuberosum"
+      },
+      "wiki_title": "韭",
+      "family": "搬到石蒜科",
+      "intro": "石蒜科蔥屬的多年生草本。葉片扁平、香氣濃郁。雲林、彰化為主要產區，全年皆可生產。韭菜盒子、韭菜煎蛋、韭菜炒花枝皆為經典台菜。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化"
+      ],
+      "varieties": [
+        "闊葉韭菜",
+        "細葉韭菜"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 K",
+        "膳食纖維",
+        "鐵質"
+      ],
+      "storage": "冷藏 5-7 天；切段冷凍可保存 3 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "30-65 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "40-80 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Allium_tuberosum2.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-chinese-chive.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "yellow-chive": {
+      "id": "yellow-chive",
+      "names": {
+        "zh": "韭黃",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Allium tuberosum"
+      },
+      "wiki_title": "韭",
+      "family": "搬到石蒜科",
+      "intro": "石蒜科蔥屬的韭菜遮光栽培品。在無光環境下生長故葉片金黃柔軟。桃園大溪為台灣主要產區。韭黃炒肉絲、韭黃魷魚、韭黃炒蛋皆鮮甜。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "桃園大溪"
+      ],
+      "varieties": [
+        "韭黃"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "膳食纖維",
+        "鐵質"
+      ],
+      "storage": "冷藏 3-5 天；不耐久放；切段料理。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-200 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "80-180 元/斤",
+          "note": "大溪產地"
+        },
+        {
+          "region": "南部",
+          "range": "100-200 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "100-200 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Allium_tuberosum2.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-yellow-chive.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chive-flower": {
+      "id": "chive-flower",
+      "names": {
+        "zh": "韭菜花",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Allium tuberosum"
+      },
+      "wiki_title": "韭",
+      "family": "搬到石蒜科",
+      "intro": "石蒜科蔥屬的韭菜花序。全台採收，9-11 月為盛產期。可清炒、做韭菜花醬。家常版「韭菜花炒肉絲」風味獨特。",
+      "season_months": [
+        9,
+        10,
+        11
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "白花韭菜",
+        "韭菜花"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "膳食纖維",
+        "鐵質"
+      ],
+      "storage": "冷藏 5-7 天；切段冷凍可保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-100 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "35-90 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "35-90 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "40-100 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Allium_tuberosum2.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-chive-flower.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "leek": {
+      "id": "leek",
+      "names": {
+        "zh": "蒜苔",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Allium sativum"
+      },
+      "wiki_title": "蒜",
+      "family": null,
+      "intro": "石蒜科蔥屬大蒜的花莖。雲林、彰化為主產區，4-6 月為短暫產期。蒜苔炒肉絲是經典料理，比蒜苗清脆爽口。",
+      "season_months": [
+        4,
+        5,
+        6
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化"
+      ],
+      "varieties": [
+        "蒜苔",
+        "蒜薹"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "蒜素",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1 週；切段冷凍可保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-130 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-110 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "50-110 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-130 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Allium_sativum_Woodwill_1793.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-leek.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "cilantro": {
+      "id": "cilantro",
+      "names": {
+        "zh": "香菜",
+        "zh_alt": [
+          "芫荽",
+          "莞荽"
+        ],
+        "en": null,
+        "scientific": "Coriandrum sativum"
+      },
+      "wiki_title": "芫荽",
+      "family": null,
+      "intro": "繖形科芫荽屬的一年生草本。葉片有獨特香氣，是台菜、東南亞料理重要香料。10 月至隔年 3 月為盛產期。湯麵、肉羹、東南亞料理（沾醬、生菜）皆需要。**約 10-15% 人類因基因感知為肥皂味**。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "香菜",
+        "芫荽"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "維生素 A",
+        "維生素 C",
+        "鉀"
+      ],
+      "storage": "冷藏 5-7 天；連根存放保鮮較久；切碎冷凍可保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-100 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-80 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-80 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-90 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-cilantro.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "thai-basil": {
+      "id": "thai-basil",
+      "names": {
+        "zh": "九層塔",
+        "zh_alt": [
+          "羅勒"
+        ],
+        "en": null,
+        "scientific": "Ocimum basilicum"
+      },
+      "wiki_title": "羅勒",
+      "family": null,
+      "intro": "唇形科羅勒屬的多年生草本。葉片有獨特香氣，台灣俗稱「九層塔」。三杯雞、九層塔煎蛋、義式青醬皆需此香料。全台栽培，3-10 月為盛產期。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "甜羅勒（義式）",
+        "九層塔（亞洲）",
+        "紫蘇羅勒"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "維生素 A",
+        "鎂",
+        "錳"
+      ],
+      "storage": "冷藏 5-7 天；切碎拌油冷凍可保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-70 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Basil-Basilico-Ocimum_basilicum-albahaca.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-thai-basil.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "mint": {
+      "id": "mint",
+      "names": {
+        "zh": "薄荷",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "薄荷",
+      "family": null,
+      "intro": "唇形科薄荷屬的多年生草本。葉片有清涼香氣，全台栽培容易。可作甜點裝飾、薄荷茶、Mojito 調酒、莓果沙拉。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "留蘭香",
+        "胡椒薄荷",
+        "蘋果薄荷",
+        "巧克力薄荷"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "鐵質",
+        "錳"
+      ],
+      "storage": "冷藏 1 週；切碎冷凍可保存 3 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-80 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-70 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-70 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-80 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mentha_canadensis.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-mint.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "rosemary": {
+      "id": "rosemary",
+      "names": {
+        "zh": "迷迭香",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Rosmarinus officinalis"
+      },
+      "wiki_title": "迷迭香",
+      "family": null,
+      "intro": "唇形科迷迭香屬的常綠灌木。葉片有獨特木質香氣，西式料理重要香草。烤雞、烤馬鈴薯、燉牛肉皆需迷迭香。台灣全台栽培容易。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "普通迷迭香",
+        "匍匐迷迭香"
+      ],
+      "nutrition": [
+        "抗氧化物",
+        "維生素 C",
+        "鐵質"
+      ],
+      "storage": "冷藏 1-2 週；風乾後密封 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "60-140 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rosmarinus_officinalis133095382.jpg",
+        "license": "CC BY 2.0",
+        "local": "data/covers/vegetable-rosemary.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "thyme": {
+      "id": "thyme",
+      "names": {
+        "zh": "百里香",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "百里香屬",
+      "family": null,
+      "intro": "唇形科百里香屬的多年生草本。葉片有微辛辣香氣，西式料理重要香草。法式高湯、雞肉料理、燉煮菜常用。台灣多為溫室栽培。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台溫室"
+      ],
+      "varieties": [
+        "普通百里香",
+        "檸檬百里香"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "維生素 A",
+        "鐵質"
+      ],
+      "storage": "冷藏 1-2 週；風乾後密封 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "80-180 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "70-150 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "70-150 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "80-180 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Thymus_vulgaris1.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-thyme.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "dill": {
+      "id": "dill",
+      "names": {
+        "zh": "蒔蘿",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Anethum graveolens"
+      },
+      "wiki_title": "蒔蘿",
+      "family": null,
+      "intro": "繖形科蒔蘿屬的一年生草本。葉片細裂如羽毛、香氣特殊。台灣多為溫室栽培，11 月至隔年 3 月為盛產期。北歐料理（醃鮭魚、醃黃瓜）必備香草。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台溫室"
+      ],
+      "varieties": [
+        "蒔蘿",
+        "茴香的近親"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 C",
+        "鈣"
+      ],
+      "storage": "冷藏 5-7 天；冷凍可保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "60-140 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Illustration_Anethum_graveolens_clean.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-dill.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "roselle": {
+      "id": "roselle",
+      "names": {
+        "zh": "洛神花",
+        "zh_alt": [
+          "玫瑰茄"
+        ],
+        "en": null,
+        "scientific": "Hibiscus sabdariffa"
+      },
+      "wiki_title": "洛神花",
+      "family": null,
+      "intro": "錦葵科木槿屬的一年生草本。鮮紅色花萼為食用部位，台東金峰為主產區。10-12 月為短暫產期。製成洛神花茶、洛神蜜餞、洛神果醬，是台東代表性農產品。",
+      "season_months": [
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台東金峰"
+      ],
+      "varieties": [
+        "洛神花",
+        "玫瑰茄"
+      ],
+      "nutrition": [
+        "花青素",
+        "維生素 C",
+        "有機酸",
+        "鐵質"
+      ],
+      "storage": "鮮花萼冷藏 1 週；曬乾密封 6 個月；蜜餞可保存 1 年。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤鮮"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-90 元/斤",
+          "note": "台東金峰產地"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flor_de_Jamaica.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-roselle.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bean-sprout": {
+      "id": "bean-sprout",
+      "names": {
+        "zh": "黃豆芽",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "豆芽",
+      "family": null,
+      "intro": "豆科大豆屬黃豆種子的發芽。全台栽培，全年皆可生產。比綠豆芽粗壯、根長，可清炒、煮湯、做韓式拌菜。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "黃豆芽"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "維生素 C",
+        "葉酸",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 3-5 天；不冷凍；當天料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "20-40 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "15-35 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "15-35 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "20-40 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:-2022-01-12_Bean_sprouts%2C_Trimingham%2C_Norfolk.JPG",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-bean-sprout.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "mung-bean-sprout": {
+      "id": "mung-bean-sprout",
+      "names": {
+        "zh": "綠豆芽",
+        "zh_alt": [
+          "銀芽"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "豆芽",
+      "family": null,
+      "intro": "豆科豇豆屬綠豆種子的發芽。全台栽培，全年皆可生產。台灣俗稱「銀芽」，是炒春捲、夜市炒麵、涼麵的常見配料。比黃豆芽更脆嫩。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "銀芽（去頭尾）",
+        "綠豆芽（整株）"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "葉酸",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "冷藏 3-5 天；不冷凍；當天料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "15-30 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "10-25 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "10-25 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "15-30 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:-2022-01-12_Bean_sprouts%2C_Trimingham%2C_Norfolk.JPG",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-mung-bean-sprout.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "alfalfa-sprout": {
+      "id": "alfalfa-sprout",
+      "names": {
+        "zh": "苜蓿芽",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Medicago sativa"
+      },
+      "wiki_title": "紫花苜蓿",
+      "family": null,
+      "intro": "豆科苜蓿屬的紫花苜蓿芽。全台溫室栽培。常作為三明治、生菜沙拉、潛艇堡的清脆配料。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台溫室"
+      ],
+      "varieties": [
+        "苜蓿芽"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "維生素 C",
+        "膳食纖維",
+        "葉酸"
+      ],
+      "storage": "冷藏 5-7 天；不冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/盒"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/盒"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/盒"
+        },
+        {
+          "region": "東部",
+          "range": "30-60 元/盒"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucerne_flowers.jpg",
+        "license": "GFDL 1.2",
+        "local": "data/covers/vegetable-alfalfa-sprout.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "pea-sprout-purple": {
+      "id": "pea-sprout-purple",
+      "names": {
+        "zh": "紫高麗芽",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Brassica oleracea"
+      },
+      "wiki_title": "結球甘藍",
+      "family": null,
+      "intro": "十字花科甘藍屬紫高麗菜的嫩芽。全台溫室栽培。色彩鮮明，常作為高級沙拉、開胃菜的點綴。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台溫室"
+      ],
+      "varieties": [
+        "紫高麗芽",
+        "彩色芽菜"
+      ],
+      "nutrition": [
+        "花青素",
+        "維生素 C",
+        "葉酸"
+      ],
+      "storage": "冷藏 3-5 天；不冷凍；當天食用最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-80 元/盒"
+        },
+        {
+          "region": "中部",
+          "range": "35-70 元/盒"
+        },
+        {
+          "region": "南部",
+          "range": "35-70 元/盒"
+        },
+        {
+          "region": "東部",
+          "range": "40-80 元/盒"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cabbage.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-pea-sprout-purple.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bamboo-shoot": {
+      "id": "bamboo-shoot",
+      "names": {
+        "zh": "桂竹筍",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Phyllostachys reticulata"
+      },
+      "wiki_title": "桂竹",
+      "family": null,
+      "intro": "禾本科剛竹屬桂竹的春筍。南投、嘉義為主產區，4-5 月為短暫產季。竹筍肉燥、桂筍湯、桂筍乾為傳統料理。產季短，但竹筍乾可全年食用。",
+      "season_months": [
+        4,
+        5
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投",
+        "嘉義"
+      ],
+      "varieties": [
+        "桂竹筍",
+        "桂筍乾"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鉀",
+        "蛋白質",
+        "鋅"
+      ],
+      "storage": "鮮筍冷藏 3-5 天；汆燙後可冷凍 6 個月；筍乾密封 1 年。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-100 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "35-90 元/斤",
+          "note": "南投產地"
+        },
+        {
+          "region": "南部",
+          "range": "40-100 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "50-100 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Phyllostachys_bambusoides_MS3497.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-bamboo-shoot.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bamboo-shoot-green": {
+      "id": "bamboo-shoot-green",
+      "names": {
+        "zh": "綠竹筍",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "綠竹",
+      "family": null,
+      "intro": "禾本科剛竹屬綠竹的春夏筍。新北觀音山、雲林古坑為主要產區，5-10 月為盛產期。涼拌綠竹筍、竹筍排骨湯、滷竹筍皆夏日經典消暑料理。",
+      "season_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "新北觀音山",
+        "雲林古坑"
+      ],
+      "varieties": [
+        "綠竹筍"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鉀",
+        "蛋白質",
+        "鋅"
+      ],
+      "storage": "鮮筍冷藏 3-5 天；汆燙後可冷凍 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤",
+          "note": "觀音山產地"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "60-140 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-150 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:07.05_%E7%B8%BD%E7%B5%B1%E5%8F%83%E6%8B%9C%E3%80%8C%E4%B8%89%E5%B3%BD%E7%A5%96%E5%B8%AB%E5%BB%9F%E3%80%8D_%2848203217862%29.jpg",
+        "license": "CC BY 2.0",
+        "local": "data/covers/vegetable-bamboo-shoot-green.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bamboo-shoot-mazhu": {
+      "id": "bamboo-shoot-mazhu",
+      "names": {
+        "zh": "麻竹筍",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "麻竹",
+      "family": null,
+      "intro": "禾本科麻竹屬的麻竹筍。全台山區為主產區，4-10 月為盛產期。麻筍體型大、纖維粗，適合燉煮、做筍乾、發酵成酸筍。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台山區"
+      ],
+      "varieties": [
+        "麻竹筍",
+        "甜筍",
+        "酸筍"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鉀",
+        "鋅"
+      ],
+      "storage": "鮮筍冷藏 3-5 天；筍乾、酸筍可長期保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dendrocalamus_latiflorus_-_Shinjuku_Gyo-en_Greenhouse_-_Tokyo%2C_Japan_-_DSC05729.jpg",
+        "license": "CC0",
+        "local": "data/covers/vegetable-bamboo-shoot-mazhu.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bamboo-shoot-winter": {
+      "id": "bamboo-shoot-winter",
+      "names": {
+        "zh": "冬筍",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Phyllostachys edulis"
+      },
+      "wiki_title": "孟宗竹",
+      "family": null,
+      "intro": "禾本科剛竹屬孟宗竹的冬季嫩筍。南投鹿谷、嘉義為主產區，11 月至隔年 2 月為產季。冬筍燉肉、冬筍炒香菇、冬筍羹皆是冬季高級料理。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投鹿谷",
+        "嘉義"
+      ],
+      "varieties": [
+        "冬筍",
+        "孟宗竹冬筍"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鉀",
+        "蛋白質"
+      ],
+      "storage": "鮮筍冷藏 5-7 天；不耐久放。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "150-350 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "120-300 元/斤",
+          "note": "鹿谷產地"
+        },
+        {
+          "region": "南部",
+          "range": "150-330 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "180-350 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bamboo_forest.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-bamboo-shoot-winter.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "water-bamboo": {
+      "id": "water-bamboo",
+      "names": {
+        "zh": "茭白筍",
+        "zh_alt": [
+          "美人腿"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "菰",
+      "family": null,
+      "intro": "禾本科菰屬的水生植物，因被「黑穗菌」感染而膨大莖部成為食用茭白筍。南投埔里、苗栗為主要產區，5-10 月為盛產期。三杯茭白筍、茭白筍肉絲為人氣料理。",
+      "season_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投埔里",
+        "苗栗"
+      ],
+      "varieties": [
+        "美人腿",
+        "茭筍"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "維生素 B 群",
+        "鉀"
+      ],
+      "storage": "冷藏 1 週；切後立即料理。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/斤",
+          "note": "埔里產地"
+        },
+        {
+          "region": "南部",
+          "range": "30-65 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "30-70 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Water_bamboo.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-water-bamboo.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "water-caltrop": {
+      "id": "water-caltrop",
+      "names": {
+        "zh": "菱角",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "菱",
+      "family": null,
+      "intro": "千屈菜科菱屬的一年生水生植物果實。台南官田為台灣主要產區，9-11 月為產季。可整顆水煮食用、或剝殼做菱角排骨湯、菱角粉等加工品。",
+      "season_months": [
+        9,
+        10,
+        11
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台南官田"
+      ],
+      "varieties": [
+        "紅菱角",
+        "綠菱角"
+      ],
+      "nutrition": [
+        "澱粉",
+        "蛋白質",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "新鮮冷藏 1 週；煮熟可冷藏 3-5 天或冷凍 1 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "40-100 元/斤",
+          "note": "官田產地"
+        },
+        {
+          "region": "東部",
+          "range": "60-130 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Water-caltrops.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-water-caltrop.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "arrow-leaf": {
+      "id": "arrow-leaf",
+      "names": {
+        "zh": "茨菇葉",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Sagittaria sagittifolia"
+      },
+      "wiki_title": "慈姑",
+      "family": null,
+      "intro": "澤瀉科慈姑屬的水生植物嫩葉。新竹、苗栗有少量栽培。汆燙後做客家料理。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "新竹",
+        "苗栗"
+      ],
+      "varieties": [
+        "茨菇葉"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 C",
+        "葉酸"
+      ],
+      "storage": "冷藏 3-5 天；汆燙後可冷藏。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-100 元/把",
+          "note": "罕見"
+        },
+        {
+          "region": "中部",
+          "range": "35-90 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "35-90 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "40-100 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:SagittariaSagittifoliaLeaves.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-arrow-leaf.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bird-nest-fern": {
+      "id": "bird-nest-fern",
+      "names": {
+        "zh": "山蘇",
+        "zh_alt": [
+          "台灣山蘇花"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "山蘇",
+      "family": null,
+      "intro": "鐵角蕨科鐵角蕨屬的常綠草本。台灣原生種，葉片新芽食用，全年皆有。花蓮、台東、南投為主產區。山蘇炒小魚乾、原住民風味料理常用。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "花蓮",
+        "台東",
+        "南投"
+      ],
+      "varieties": [
+        "台灣山蘇花",
+        "南洋山蘇"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鈣",
+        "鐵質",
+        "鉀"
+      ],
+      "storage": "冷藏 3-5 天；當天料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-100 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "35-90 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "35-90 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-80 元/把",
+          "note": "花蓮產地"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Asplenium_trichomanes_subsp_quadrivalens.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-bird-nest-fern.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "vegetable-fern": {
+      "id": "vegetable-fern",
+      "names": {
+        "zh": "過貓",
+        "zh_alt": [
+          "過溝菜蕨"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "過溝菜蕨",
+      "family": null,
+      "intro": "蹄蓋蕨科過溝菜蕨屬的多年生蕨類。嫩葉與卷鬚為食用部位，全台山區常見，3-10 月為盛產期。汆燙拌薑絲、過貓沙拉、過貓魷魚為傳統料理。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台山區"
+      ],
+      "varieties": [
+        "過溝菜蕨",
+        "過貓"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "鐵質",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 3-5 天；當天料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-80 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-70 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-70 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-80 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Vegetable_fern.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-vegetable-fern.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "rattan-shoot": {
+      "id": "rattan-shoot",
+      "names": {
+        "zh": "藤心",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Calamus jenkinsianus"
+      },
+      "wiki_title": "黃藤屬",
+      "family": null,
+      "intro": "棕櫚科省藤屬的嫩芽。花蓮、台東山區採集為主，全年皆可採。原住民傳統料理「藤心排骨湯」苦中帶甘，是阿美族特色食材。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "花蓮",
+        "台東"
+      ],
+      "varieties": [
+        "黃藤心",
+        "山藤心"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鉀",
+        "礦物質"
+      ],
+      "storage": "冷藏 1 週；常溫 3-5 天。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-250 元/支"
+        },
+        {
+          "region": "中部",
+          "range": "80-220 元/支"
+        },
+        {
+          "region": "南部",
+          "range": "100-220 元/支"
+        },
+        {
+          "region": "東部",
+          "range": "60-180 元/支",
+          "note": "花蓮產地"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lotus%20seeds%20on%20a%20mala%20jan%2010.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-rattan-shoot.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03",
+      "wiki_image_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Calamus_draco_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-023.jpg",
+      "wiki_image": "Calamus_draco_-_Köhler–s_Medizinal-Pflanzen-023.jpg"
+    },
+    "pigeon-pea": {
+      "id": "pigeon-pea",
+      "names": {
+        "zh": "樹豆",
+        "zh_alt": [
+          "木豆"
+        ],
+        "en": null,
+        "scientific": "Cajanus cajan"
+      },
+      "wiki_title": "木豆",
+      "family": null,
+      "intro": "豆科木豆屬的多年生灌木。種子可乾燥食用，台東、屏東為主產區，11 月至隔年 2 月為產季。原住民傳統食材「樹豆排骨湯」溫補滋養。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台東",
+        "屏東"
+      ],
+      "varieties": [
+        "樹豆",
+        "木豆",
+        "白樹豆"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "膳食纖維",
+        "鐵質",
+        "葉酸"
+      ],
+      "storage": "乾燥密封 1 年；煮熟可冷凍 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-250 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "80-220 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "80-220 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-200 元/斤",
+          "note": "台東產地"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cajanus_cajan.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-pigeon-pea.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "tana": {
+      "id": "tana",
+      "names": {
+        "zh": "刺蔥",
+        "zh_alt": [
+          "食茱萸"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "食茱萸",
+      "family": null,
+      "intro": "芸香科食茱萸屬的常綠喬木嫩葉。原住民傳統香料植物，全台山區可見。葉片有麻刺感，可代花椒。原住民料理（雞湯、烤肉醃料）常用。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台山區"
+      ],
+      "varieties": [
+        "食茱萸",
+        "刺蔥"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "鐵質",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1 週；曬乾後密封 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/把",
+          "note": "罕見"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-100 元/把",
+          "note": "原住民部落"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E9%A3%9F%E8%8C%B1%E8%90%B8.jpg",
+        "license": "CC BY-SA 2.0",
+        "local": "data/covers/vegetable-tana.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "black-nightshade": {
+      "id": "black-nightshade",
+      "names": {
+        "zh": "龍葵",
+        "zh_alt": [
+          "烏甜仔菜"
+        ],
+        "en": null,
+        "scientific": "Solanum nigrum"
+      },
+      "wiki_title": "龍葵",
+      "family": null,
+      "intro": "茄科茄屬的一年生草本。全台路邊雜地常見，3-11 月為盛產期。葉片汆燙拌蒜末、煮湯，是台灣阿嬤們熟悉的「烏甜仔菜」。**未熟果有毒，僅食葉與成熟黑色果**。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "龍葵",
+        "黑甜菜"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "維生素 C",
+        "鐵質"
+      ],
+      "storage": "冷藏 3-5 天；當天料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-70 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Solanum_nigrum.jpeg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-black-nightshade.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chuan-qi": {
+      "id": "chuan-qi",
+      "names": {
+        "zh": "川七",
+        "zh_alt": [
+          "洋落葵"
+        ],
+        "en": null,
+        "scientific": "Anredera cordifolia"
+      },
+      "wiki_title": "落葵薯",
+      "family": null,
+      "intro": "落葵科落葵薯屬的多年生纏繞性藤本。葉腋生珠芽（小球莖），是食用部位之一。葉片亦可食。全台栽培容易，3-11 月為盛產期。麻油薑爆炒最常見。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "川七",
+        "洋落葵"
+      ],
+      "nutrition": [
+        "維生素 A",
+        "鈣",
+        "鐵質",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 3-5 天；當天料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-70 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Anredera_Cordifolia.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-chuan-qi.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "red-quinoa": {
+      "id": "red-quinoa",
+      "names": {
+        "zh": "紅藜",
+        "zh_alt": [
+          "台灣藜"
+        ],
+        "en": null,
+        "scientific": "Chenopodium formosanum"
+      },
+      "wiki_title": "紅藜",
+      "family": null,
+      "intro": "莧科藜屬的台灣特有亞種，俗稱「台灣藜」。屏東、台東為主產區，12 月至隔年 2 月為採收期。原住民傳統穀物，富含完整蛋白質，是「超級食物」（superfood）。",
+      "season_months": [
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "屏東",
+        "台東"
+      ],
+      "varieties": [
+        "紅藜",
+        "台灣藜"
+      ],
+      "nutrition": [
+        "完整蛋白質",
+        "膳食纖維",
+        "鐵質",
+        "鋅"
+      ],
+      "storage": "乾燥密封陰涼處 1 年；煮熟冷藏 5 天。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "300-800 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "260-700 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "260-700 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "200-600 元/斤",
+          "note": "原住民部落產地"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E8%B3%BD%E5%A4%8F%E6%97%8F%E7%9A%84%E7%B4%85%E8%97%9C.JPG",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-red-quinoa.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "foxtail-millet": {
+      "id": "foxtail-millet",
+      "names": {
+        "zh": "小米",
+        "zh_alt": [
+          "粟"
+        ],
+        "en": null,
+        "scientific": "Setaria italica"
+      },
+      "wiki_title": "小米",
+      "family": null,
+      "intro": "禾本科狗尾草屬的一年生穀物。台東、屏東原住民部落為主產區，6-8 月為產季。原住民傳統主食，可煮粥、釀小米酒、做小米麻糬。",
+      "season_months": [
+        6,
+        7,
+        8
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台東",
+        "屏東"
+      ],
+      "varieties": [
+        "小米",
+        "粟"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "B 群",
+        "鐵質",
+        "鎂"
+      ],
+      "storage": "乾燥密封陰涼處 1 年；煮熟冷藏 5 天。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "200-500 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "180-450 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "180-450 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "150-400 元/斤",
+          "note": "部落產地"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Japanese_Foxtail_millet_02.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-foxtail-millet.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03",
+      "wiki_image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Japanese_Foxtail_millet_02.jpg/3840px-Japanese_Foxtail_millet_02.jpg",
+      "wiki_image": "Japanese_Foxtail_millet_02.jpg"
+    },
+    "ashitaba": {
+      "id": "ashitaba",
+      "names": {
+        "zh": "明日葉",
+        "zh_alt": [
+          "鹹草"
+        ],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "明日葉",
+      "family": null,
+      "intro": "繖形科當歸屬的多年生草本。葉片名稱由日文「明日葉」（今日採摘明日新生）來。台灣全島可栽培，全年皆有。蔬果汁、汆燙、做茶葉皆可，被視為養生植物。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "明日葉"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "維生素 K",
+        "查耳酮類化合物"
+      ],
+      "storage": "冷藏 1 週；切片乾燥可長期保存做茶。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "60-150 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Angelica_keiskei_leaves.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-ashitaba.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "stink-bean": {
+      "id": "stink-bean",
+      "names": {
+        "zh": "臭菜",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "臭豆",
+      "family": null,
+      "intro": "豆科鬚牙花屬的多年生草本。南投仁愛山區零星栽培，3-10 月為盛產期。賽德克族特色蔬菜，氣味獨特但風味誘人。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南投仁愛"
+      ],
+      "varieties": [
+        "臭菜",
+        "印加瓜"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鐵質",
+        "蛋白質"
+      ],
+      "storage": "冷藏 5-7 天；當地當天食用最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "極罕見"
+        },
+        {
+          "region": "中部",
+          "range": "南投產地"
+        },
+        {
+          "region": "南部",
+          "range": "極罕見"
+        },
+        {
+          "region": "東部",
+          "range": "極罕見"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Parkia_speciosa.JPG",
+        "license": "CC BY 2.5",
+        "local": "data/covers/vegetable-stink-bean.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03",
+      "wiki_image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Parkia_speciosa.JPG",
+      "wiki_image": "Parkia_speciosa.JPG"
+    },
+    "water-lily-pad": {
+      "id": "water-lily-pad",
+      "names": {
+        "zh": "水蓮",
+        "zh_alt": [
+          "野蓮"
+        ],
+        "en": null,
+        "scientific": "Nymphoides hydrophylla"
+      },
+      "wiki_title": "龍骨瓣莕菜",
+      "family": null,
+      "intro": "睡菜科莕菜屬的水生植物嫩莖。高雄美濃為台灣主要產區，4-10 月為盛產期。長條形嫩莖清脆爽口，蒜炒、汆燙皆鮮甜。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "高雄美濃"
+      ],
+      "varieties": [
+        "水蓮",
+        "野蓮"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "維生素 C",
+        "鉀"
+      ],
+      "storage": "冷藏 1 週；切段冷凍可保存。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/把",
+          "note": "美濃產地"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nymphoides_hydrophylla_7918.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-water-lily-pad.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "lotus-seed": {
+      "id": "lotus-seed",
+      "names": {
+        "zh": "蓮子",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Nelumbo nucifera"
+      },
+      "wiki_title": "蓮",
+      "family": null,
+      "intro": "蓮科蓮屬蓮花的種子。台南白河為主要產區，7-10 月為產季。蓮子湯、銀耳蓮子湯、蓮子冰糖紅棗皆養生甜品。",
+      "season_months": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台南白河"
+      ],
+      "varieties": [
+        "新鮮蓮子",
+        "乾蓮子",
+        "去芯蓮子"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "膳食纖維",
+        "鎂",
+        "鉀"
+      ],
+      "storage": "新鮮冷藏 1 週；乾燥密封 1 年；煮熟冷凍 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "150-350 元/斤鮮"
+        },
+        {
+          "region": "中部",
+          "range": "120-300 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "100-250 元/斤",
+          "note": "白河產地"
+        },
+        {
+          "region": "東部",
+          "range": "150-330 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fleur_de_lotus.jpg",
+        "license": "CC BY-SA 2.0 be",
+        "local": "data/covers/vegetable-lotus-seed.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "bamboo-leaf": {
+      "id": "bamboo-leaf",
+      "names": {
+        "zh": "月桃",
+        "zh_alt": [
+          "月桃葉"
+        ],
+        "en": null,
+        "scientific": "Alpinia zerumbet"
+      },
+      "wiki_title": "月桃",
+      "family": null,
+      "intro": "薑科月桃屬的多年生草本葉片。全台山區常見，4-8 月為盛產期。台灣傳統「粽葉」原料之一，月桃葉粽是端午節的經典。葉片亦可包食物如月桃飯糰。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台山區"
+      ],
+      "varieties": [
+        "月桃葉"
+      ],
+      "nutrition": [
+        "天然抗菌（葉片）"
+      ],
+      "storage": "新鮮冷藏 1 週；曬乾密封 1 年。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-80 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-70 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-70 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-80 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alpinia_zerumbet2CaryCass.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-bamboo-leaf.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chinese-leek": {
+      "id": "chinese-leek",
+      "names": {
+        "zh": "韭菜花",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Allium tuberosum"
+      },
+      "wiki_title": "韭",
+      "family": "搬到石蒜科",
+      "intro": "石蒜科蔥屬的韭菜花序，9-11 月為產季。汆燙、清炒、煮湯皆適合，獨特韭菜花香。",
+      "season_months": [
+        9,
+        10,
+        11
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "韭菜花",
+        "細韭菜花"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "鐵質",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 5-7 天。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-100 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "35-90 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "35-90 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "40-100 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Allium_tuberosum2.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-chinese-leek.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "kohlrabi": {
+      "id": "kohlrabi",
+      "names": {
+        "zh": "大頭菜",
+        "zh_alt": [
+          "球莖甘藍"
+        ],
+        "en": null,
+        "scientific": "Brassica oleracea"
+      },
+      "wiki_title": "球莖甘藍",
+      "family": null,
+      "intro": "十字花科蕓薹屬的甘藍變種，膨大球莖為食用部位。雲林、彰化為主產區，11 月至隔年 3 月為盛產期。涼拌、炒、煮湯皆爽脆。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化"
+      ],
+      "varieties": [
+        "球莖甘藍",
+        "綠大頭",
+        "紫大頭"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "膳食纖維",
+        "鉀"
+      ],
+      "storage": "冷藏 1-2 週；切後冷藏 1 週內食用。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/個"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/個"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/個"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/個"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_pair_of_cabbage_turnips_in_home.jpg",
+        "license": "CC BY-SA 4.0",
+        "local": "data/covers/vegetable-kohlrabi.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "sayote-vine": {
+      "id": "sayote-vine",
+      "names": {
+        "zh": "芋梗",
+        "zh_alt": [
+          "芋頭莖"
+        ],
+        "en": null,
+        "scientific": "Colocasia esculenta"
+      },
+      "wiki_title": "芋",
+      "family": null,
+      "intro": "天南星科芋屬的芋頭莖梗，南部少量栽培，4-10 月為盛產期。可清炒、煮湯。**生食可能引起皮膚癢，需充分加熱**。",
+      "season_months": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "南部"
+      ],
+      "varieties": [
+        "芋梗",
+        "芋莖"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鉀",
+        "鈣"
+      ],
+      "storage": "冷藏 1 週；汆燙後可冷藏。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-70 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-60 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-60 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-65 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:TaroAKL.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-sayote-vine.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "pak-choi-shanghai": {
+      "id": "pak-choi-shanghai",
+      "names": {
+        "zh": "上海青",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "芸薹属 芸薹"
+      },
+      "wiki_title": "青江菜",
+      "family": null,
+      "intro": "十字花科蕓薹屬的青江菜小型品種。葉片青翠寬扁，全台栽培，全年皆有。比一般青江菜更柔嫩，常見於港式料理。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台"
+      ],
+      "varieties": [
+        "上海青",
+        "小青江"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "鈣",
+        "鐵質"
+      ],
+      "storage": "冷藏 3-5 天。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "30-60 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "25-50 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-55 元/把"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baby_Pak_Choi_%2801%29.JPG",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-pak-choi-shanghai.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chinese-mustard": {
+      "id": "chinese-mustard",
+      "names": {
+        "zh": "雪裡紅",
+        "zh_alt": [
+          "雪菜"
+        ],
+        "en": null,
+        "scientific": "Brassica juncea"
+      },
+      "wiki_title": "芥菜",
+      "family": null,
+      "intro": "十字花科蕓薹屬的雪菜醃漬品。雲林、嘉義為主產區，多在冬季新鮮芥菜採收後醃漬。雪菜炒肉絲、雪菜筍絲為人氣料理。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "嘉義"
+      ],
+      "varieties": [
+        "雪裡紅",
+        "雪菜",
+        "梅干菜"
+      ],
+      "nutrition": [
+        "維生素 C",
+        "鐵質",
+        "膳食纖維"
+      ],
+      "storage": "醃漬後冷藏 1 個月；密封冷凍可保存 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-150 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Brassica_juncea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-168.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-chinese-mustard.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03",
+      "wiki_image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Brassica_juncea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-168.jpg",
+      "wiki_image": "Brassica_juncea_-_Köhler–s_Medizinal-Pflanzen-168.jpg"
+    },
+    "artichoke": {
+      "id": "artichoke",
+      "names": {
+        "zh": "朝鮮薊",
+        "zh_alt": [],
+        "en": null,
+        "scientific": "Cynara scolymus"
+      },
+      "wiki_title": "朝鮮薊",
+      "family": null,
+      "intro": "菊科菜薊屬的多年生草本。花苞為食用部位，台中、彰化少量栽培，3-5 月為產季。義式料理常見，朝鮮薊蒸、烤、做沙拉皆適合。",
+      "season_months": [
+        3,
+        4,
+        5
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台中",
+        "彰化"
+      ],
+      "varieties": [
+        "朝鮮薊"
+      ],
+      "nutrition": [
+        "膳食纖維（極高）",
+        "葉酸",
+        "維生素 C",
+        "鎂"
+      ],
+      "storage": "冷藏 1 週；煮熟可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-300 元/個"
+        },
+        {
+          "region": "中部",
+          "range": "80-260 元/個"
+        },
+        {
+          "region": "南部",
+          "range": "100-280 元/個"
+        },
+        {
+          "region": "東部",
+          "range": "120-300 元/個"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Artichokes.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-artichoke.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "asparagus": {
+      "id": "asparagus",
+      "names": {
+        "zh": "蘆筍",
+        "zh_alt": [
+          "石刁柏"
+        ],
+        "en": null,
+        "scientific": "Asparagus officinalis"
+      },
+      "wiki_title": "蘆筍",
+      "family": null,
+      "intro": "天門冬科天門冬屬的多年生草本嫩芽。台南、嘉義為主產區，3-10 月為盛產期。可清炒、汆燙、燒烤、做沙拉，是西餐常見高檔蔬菜。",
+      "season_months": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "台南",
+        "嘉義"
+      ],
+      "varieties": [
+        "綠蘆筍",
+        "白蘆筍",
+        "紫蘆筍"
+      ],
+      "nutrition": [
+        "葉酸",
+        "維生素 K",
+        "維生素 C",
+        "膳食纖維"
+      ],
+      "storage": "冷藏 1 週；用濕紙巾包裹保鮮；汆燙後可冷凍。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-250 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "80-220 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "60-180 元/斤",
+          "note": "台南產地"
+        },
+        {
+          "region": "東部",
+          "range": "100-240 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Asparagus_plants_-_geograph.org.uk_-_552470.jpg",
+        "license": "CC BY-SA 2.0",
+        "local": "data/covers/vegetable-asparagus.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "arugula": {
+      "id": "arugula",
+      "names": {
+        "zh": "芝麻葉",
+        "zh_alt": [
+          "芝麻菜"
+        ],
+        "en": null,
+        "scientific": "Eruca sativa"
+      },
+      "wiki_title": "芝麻菜",
+      "family": null,
+      "intro": "十字花科芝麻菜屬的一年生草本。葉片有獨特芝麻香、微辣口感，是義式沙拉常見食材。台灣多為溫室栽培，11 月至隔年 3 月為盛產期。",
+      "season_months": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "全台溫室"
+      ],
+      "varieties": [
+        "芝麻葉",
+        "芝麻菜",
+        "Rocket"
+      ],
+      "nutrition": [
+        "維生素 K",
+        "葉酸",
+        "鈣",
+        "鐵質"
+      ],
+      "storage": "冷藏 5-7 天；不耐久放。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/盒"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/盒"
+        },
+        {
+          "region": "南部",
+          "range": "50-130 元/盒"
+        },
+        {
+          "region": "東部",
+          "range": "60-140 元/盒"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eruca_sativa_1_IP0206101.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-arugula.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "chayote-shoot-mountain": {
+      "id": "chayote-shoot-mountain",
+      "names": {
+        "zh": "山蘇花",
+        "zh_alt": [],
+        "en": null,
+        "scientific": null
+      },
+      "wiki_title": "山蘇",
+      "family": null,
+      "intro": "鐵角蕨科鐵角蕨屬的山蘇（與一般山蘇同科），花蓮為主產區，全年皆有。原住民料理「炒山蘇」是花東美食代表。",
+      "season_months": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "花蓮"
+      ],
+      "varieties": [
+        "台灣山蘇花",
+        "南洋山蘇"
+      ],
+      "nutrition": [
+        "膳食纖維",
+        "鈣",
+        "鐵質"
+      ],
+      "storage": "冷藏 3-5 天；當天料理最佳。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "40-100 元/把"
+        },
+        {
+          "region": "中部",
+          "range": "35-90 元/把"
+        },
+        {
+          "region": "南部",
+          "range": "35-90 元/把"
+        },
+        {
+          "region": "東部",
+          "range": "30-80 元/把",
+          "note": "花蓮產地"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Asplenium_trichomanes_subsp_quadrivalens.jpg",
+        "license": "CC BY-SA 3.0",
+        "local": "data/covers/vegetable-chayote-shoot-mountain.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "black-soybean": {
+      "id": "black-soybean",
+      "names": {
+        "zh": "黑豆",
+        "zh_alt": [
+          "黑大豆"
+        ],
+        "en": null,
+        "scientific": "Glycine max"
+      },
+      "wiki_title": "大豆",
+      "family": null,
+      "intro": "豆科大豆屬黃豆的黑色品種。屏東、嘉義為主產區，10 月至隔年 1 月為採收期。可榨油、做豆豉、釀醬油、煮黑豆茶。被視為強力抗氧化食材。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "屏東",
+        "嘉義"
+      ],
+      "varieties": [
+        "青仁黑豆",
+        "黃仁黑豆"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "花青素",
+        "膳食纖維",
+        "鐵質"
+      ],
+      "storage": "乾燥密封 1 年；煮熟冷藏 5 天或冷凍 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "100-250 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "80-220 元/斤"
+        },
+        {
+          "region": "南部",
+          "range": "60-180 元/斤",
+          "note": "屏東產地"
+        },
+        {
+          "region": "東部",
+          "range": "100-220 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Soybean.USDA.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-black-soybean.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    },
+    "peanut": {
+      "id": "peanut",
+      "names": {
+        "zh": "花生",
+        "zh_alt": [
+          "土豆",
+          "落花生"
+        ],
+        "en": null,
+        "scientific": "Arachis hypogaea"
+      },
+      "wiki_title": "花生",
+      "family": null,
+      "intro": "豆科落花生屬的一年生草本。地下豆莢成熟後採收，雲林、彰化、嘉義為主產區，10 月至隔年 3 月為盛產期。鹽水花生、滷花生、花生湯、花生糖皆台灣經典。雲林虎尾為花生加工重鎮。",
+      "season_months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "season_note": null,
+      "origin_areas": [
+        "雲林",
+        "彰化",
+        "嘉義"
+      ],
+      "varieties": [
+        "黑金剛花生",
+        "九號花生",
+        "西班牙花生"
+      ],
+      "nutrition": [
+        "蛋白質",
+        "好油脂",
+        "膳食纖維",
+        "維生素 E"
+      ],
+      "storage": "帶殼乾燥密封 6 個月；剝殼後冷藏 1 個月或冷凍 6 個月。",
+      "prices": [
+        {
+          "region": "北部",
+          "range": "60-150 元/斤"
+        },
+        {
+          "region": "中部",
+          "range": "50-130 元/斤",
+          "note": "虎尾產地"
+        },
+        {
+          "region": "南部",
+          "range": "60-140 元/斤"
+        },
+        {
+          "region": "東部",
+          "range": "60-150 元/斤"
+        }
+      ],
+      "cover": {
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arachis_hypogaea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-163.jpg",
+        "license": "Public domain",
+        "local": "data/covers/vegetable-peanut.jpg"
+      },
+      "review_status": "reviewed",
+      "updated_at": "2026-05-03"
+    }
+  }
+}

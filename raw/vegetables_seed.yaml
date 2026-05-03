@@ -1,0 +1,896 @@
+# kiuno-vegetables-viewer — 蔬菜種子清單
+#
+# 每筆欄位：
+#   id:             ASCII slug（必填）
+#   zh:             中文常用名（必填）
+#   wiki:           zh.wikipedia 條目名稱（必填）
+#   season_months:  盛產月份陣列（1-12，跨年用 [11,12,1,2]）
+#   origin_areas:   主要產地（陣列）
+#   zh_alt:         別名（陣列）
+
+vegetables:
+  # ===== 葉菜類 =====
+  - id: cabbage
+    zh: 高麗菜
+    wiki: 結球甘藍
+    season_months: [11, 12, 1, 2, 3, 4]
+    origin_areas: [雲林, 彰化, 梨山]
+    zh_alt: [甘藍, 包心菜, 玻璃菜]
+
+  - id: napa-cabbage
+    zh: 大白菜
+    wiki: 大白菜
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [雲林, 彰化, 嘉義]
+    zh_alt: [包心白菜, 結球白菜]
+
+  - id: bok-choy
+    zh: 小白菜
+    wiki: 青江菜
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [全台]
+    zh_alt: [青菜]
+
+  - id: pak-choi
+    zh: 青江菜
+    wiki: 青江菜
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [雲林, 彰化, 桃園]
+    zh_alt: [湯匙菜, 青江白菜]
+
+  - id: spinach
+    zh: 菠菜
+    wiki: 菠菜
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [彰化, 雲林]
+    zh_alt: [菠薐菜]
+
+  - id: water-spinach
+    zh: 空心菜
+    wiki: 蕹菜
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台]
+    zh_alt: [蕹菜, 通菜]
+
+  - id: sweet-potato-leaf
+    zh: 地瓜葉
+    wiki: 番薯葉
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10, 11]
+    origin_areas: [全台]
+    zh_alt: [番薯葉, 過溝菜蕨]
+
+  - id: kale
+    zh: 芥藍
+    wiki: 芥藍
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [雲林, 嘉義]
+    zh_alt: [格藍菜]
+
+  - id: mustard-greens
+    zh: 芥菜
+    wiki: 芥菜
+    season_months: [11, 12, 1, 2]
+    origin_areas: [雲林, 苗栗, 屏東]
+    zh_alt: [刈菜, 長年菜]
+
+  - id: amaranth
+    zh: 莧菜
+    wiki: 莧菜
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台]
+    zh_alt: [紅莧菜, 白莧菜]
+
+  - id: lettuce-romaine
+    zh: 蘿蔓
+    wiki: 蘿蔓萵苣
+    season_months: [10, 11, 12, 1, 2, 3, 4]
+    origin_areas: [雲林, 彰化]
+    zh_alt: [蘿蔓萵苣]
+
+  - id: lettuce
+    zh: 萵苣
+    wiki: 萵苣
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [彰化, 雲林]
+    zh_alt: [生菜, 美生菜]
+
+  - id: a-cai
+    zh: A 菜
+    wiki: 萵苣
+    season_months: [10, 11, 12, 1, 2, 3, 4]
+    origin_areas: [全台]
+    zh_alt: [萵仔菜, 鵝仔菜]
+
+  - id: choy-sum
+    zh: 油菜
+    wiki: 油菜
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [全台]
+    zh_alt: [菜心]
+
+  - id: tong-ho
+    zh: 茼蒿
+    wiki: 茼蒿
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [雲林, 彰化]
+    zh_alt: [打某菜]
+
+  - id: chinese-celery
+    zh: 芹菜
+    wiki: 芹菜
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [雲林, 彰化]
+
+  - id: celery-western
+    zh: 西洋芹
+    wiki: 旱芹
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [彰化, 雲林]
+
+  - id: edible-chrysanthemum
+    zh: 山茼蒿
+    wiki: 茼蒿
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [山區零星]
+    zh_alt: [山菊]
+
+  - id: chinese-spinach
+    zh: 紅鳳菜
+    wiki: 紅鳳菜
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台]
+    zh_alt: [紫背菜]
+
+  - id: malabar-spinach
+    zh: 皇宮菜
+    wiki: 落葵
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台]
+    zh_alt: [落葵, 木耳菜]
+
+  - id: cabbage-savoy
+    zh: 皺葉甘藍
+    wiki: 結球甘藍
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [梨山]
+
+  - id: kale-curly
+    zh: 羽衣甘藍
+    wiki: 羽衣甘藍
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [全台]
+    zh_alt: [捲葉甘藍, 凱爾]
+
+  # ===== 根莖類 =====
+  - id: white-radish
+    zh: 白蘿蔔
+    wiki: 蘿蔔
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [雲林, 彰化, 美濃]
+    zh_alt: [菜頭]
+
+  - id: carrot
+    zh: 紅蘿蔔
+    wiki: 胡蘿蔔
+    season_months: [12, 1, 2, 3, 4]
+    origin_areas: [雲林, 彰化, 台南將軍]
+    zh_alt: [胡蘿蔔]
+
+  - id: sweet-potato
+    zh: 地瓜
+    wiki: 番薯
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [雲林, 台南, 高雄]
+    zh_alt: [番薯, 甘藷]
+
+  - id: potato
+    zh: 馬鈴薯
+    wiki: 馬鈴薯
+    season_months: [1, 2, 3, 4]
+    origin_areas: [台中, 雲林斗南]
+    zh_alt: [洋芋, 土豆]
+
+  - id: taro
+    zh: 芋頭
+    wiki: 芋
+    season_months: [9, 10, 11, 12, 1]
+    origin_areas: [大甲, 屏東, 苗栗公館]
+
+  - id: onion
+    zh: 洋蔥
+    wiki: 洋蔥
+    season_months: [3, 4, 5]
+    origin_areas: [屏東恆春, 雲林]
+    zh_alt: [圓蔥]
+
+  - id: ginger
+    zh: 薑
+    wiki: 姜
+    season_months: [9, 10, 11, 12]
+    origin_areas: [南投名間, 嘉義太保]
+    zh_alt: [生薑]
+
+  - id: garlic
+    zh: 大蒜
+    wiki: 蒜
+    season_months: [3, 4, 5]
+    origin_areas: [雲林莿桐, 台南學甲]
+    zh_alt: [蒜頭]
+
+  - id: turmeric
+    zh: 薑黃
+    wiki: 薑黃
+    season_months: [10, 11, 12, 1]
+    origin_areas: [南投, 嘉義]
+
+  - id: burdock
+    zh: 牛蒡
+    wiki: 牛蒡
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [台南將軍, 屏東]
+
+  - id: yam
+    zh: 山藥
+    wiki: 山藥
+    season_months: [10, 11, 12, 1, 2]
+    origin_areas: [基隆, 南投, 台南]
+    zh_alt: [淮山]
+
+  - id: lotus-root
+    zh: 蓮藕
+    wiki: 蓮
+    season_months: [7, 8, 9, 10, 11, 12]
+    origin_areas: [台南白河, 桃園觀音]
+
+  - id: sugar-cane
+    zh: 甘蔗
+    wiki: 甘蔗
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [雲林, 台南, 屏東]
+    zh_alt: [紅甘蔗]
+
+  - id: water-chestnut
+    zh: 荸薺
+    wiki: 荸薺
+    season_months: [11, 12, 1, 2]
+    origin_areas: [嘉義朴子, 屏東]
+    zh_alt: [馬蹄]
+
+  - id: arrowhead
+    zh: 慈姑
+    wiki: 慈姑
+    season_months: [12, 1, 2]
+    origin_areas: [新竹, 苗栗]
+
+  # ===== 瓜類 =====
+  - id: loofah
+    zh: 絲瓜
+    wiki: 絲瓜
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台]
+    zh_alt: [菜瓜]
+
+  - id: bitter-melon
+    zh: 苦瓜
+    wiki: 苦瓜
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [屏東, 高雄]
+    zh_alt: [涼瓜]
+
+  - id: winter-melon
+    zh: 冬瓜
+    wiki: 冬瓜
+    season_months: [5, 6, 7, 8, 9, 10]
+    origin_areas: [雲林, 嘉義, 屏東]
+
+  - id: pumpkin
+    zh: 南瓜
+    wiki: 南瓜
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [屏東, 雲林, 花蓮]
+    zh_alt: [金瓜]
+
+  - id: cucumber
+    zh: 大黃瓜
+    wiki: 黃瓜
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台]
+    zh_alt: [刺瓜]
+
+  - id: cucumber-small
+    zh: 小黃瓜
+    wiki: 黃瓜
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10, 11]
+    origin_areas: [全台]
+    zh_alt: [花胡瓜]
+
+  - id: zucchini
+    zh: 櫛瓜
+    wiki: 西葫蘆
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台]
+    zh_alt: [夏南瓜]
+
+  - id: chayote
+    zh: 佛手瓜
+    wiki: 佛手瓜
+    season_months: [9, 10, 11, 12, 1, 2, 3, 4]
+    origin_areas: [南投, 嘉義]
+    zh_alt: [龍鬚菜的果, 隼人瓜]
+
+  - id: chayote-shoot
+    zh: 龍鬚菜
+    wiki: 佛手瓜
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10, 11]
+    origin_areas: [南投仁愛, 苗栗]
+
+  - id: fuzzy-melon
+    zh: 毛瓜
+    wiki: 節瓜
+    season_months: [5, 6, 7, 8, 9, 10]
+    origin_areas: [全台]
+    zh_alt: [節瓜]
+
+  - id: snake-gourd
+    zh: 蛇瓜
+    wiki: 蛇瓜
+    season_months: [5, 6, 7, 8, 9]
+    origin_areas: [全台零星]
+
+  - id: bottle-gourd
+    zh: 葫蘆瓜
+    wiki: 葫蘆瓜
+    season_months: [5, 6, 7, 8, 9]
+    origin_areas: [全台]
+    zh_alt: [蒲瓜, 扁蒲]
+
+  # ===== 茄果類 =====
+  - id: eggplant
+    zh: 茄子
+    wiki: 茄子
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [屏東, 高雄, 台南]
+
+  - id: tomato-cooking
+    zh: 牛番茄
+    wiki: 番茄
+    season_months: [11, 12, 1, 2, 3, 4, 5]
+    origin_areas: [台中, 雲林]
+
+  - id: bell-pepper
+    zh: 青椒
+    wiki: 甜椒
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [南投, 嘉義]
+
+  - id: capsicum
+    zh: 彩椒
+    wiki: 甜椒
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [南投國姓, 苗栗大湖]
+    zh_alt: [甜椒, 燈籠椒]
+
+  - id: chili
+    zh: 辣椒
+    wiki: 辣椒
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [台南, 屏東]
+
+  - id: okra
+    zh: 秋葵
+    wiki: 秋葵
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [屏東, 高雄]
+    zh_alt: [羊角豆]
+
+  - id: corn-sweet
+    zh: 玉米
+    wiki: 玉米
+    season_months: [3, 4, 5, 11, 12, 1, 2]
+    origin_areas: [雲林, 嘉義, 台南]
+    zh_alt: [甜玉米]
+
+  - id: corn-waxy
+    zh: 糯米玉米
+    wiki: 玉米
+    season_months: [3, 4, 5, 11, 12, 1, 2]
+    origin_areas: [台中, 雲林]
+    zh_alt: [糯玉米]
+
+  # ===== 豆莢類 =====
+  - id: green-bean
+    zh: 四季豆
+    wiki: 四季豆
+    season_months: [1, 2, 3, 4, 5, 9, 10, 11, 12]
+    origin_areas: [南投, 苗栗]
+    zh_alt: [菜豆]
+
+  - id: snow-pea
+    zh: 豌豆
+    wiki: 豌豆
+    season_months: [11, 12, 1, 2, 3, 4]
+    origin_areas: [雲林, 彰化]
+    zh_alt: [荷蘭豆]
+
+  - id: edamame
+    zh: 毛豆
+    wiki: 大豆
+    season_months: [10, 11, 12, 1, 2, 3, 4, 5]
+    origin_areas: [屏東, 高雄, 嘉義]
+
+  - id: long-bean
+    zh: 長豆
+    wiki: 豇豆
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [屏東, 高雄]
+    zh_alt: [豇豆, 菜豆仔]
+
+  - id: lima-bean
+    zh: 皇帝豆
+    wiki: 萊豆
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [台南]
+    zh_alt: [萊豆]
+
+  - id: pea-shoot
+    zh: 豌豆苗
+    wiki: 豌豆
+    season_months: [11, 12, 1, 2, 3, 4]
+    origin_areas: [全台]
+
+  - id: yard-long-bean
+    zh: 醜豆
+    wiki: 豇豆
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [屏東]
+
+  - id: winged-bean
+    zh: 翼豆
+    wiki: 翼豆
+    season_months: [9, 10, 11, 12]
+    origin_areas: [南部]
+    zh_alt: [四角豆]
+
+  # ===== 花菜類 =====
+  - id: cauliflower
+    zh: 花椰菜
+    wiki: 花椰菜
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [雲林, 彰化]
+    zh_alt: [白花菜]
+
+  - id: broccoli
+    zh: 青花菜
+    wiki: 青花菜
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [雲林, 彰化]
+    zh_alt: [西蘭花, 綠花椰]
+
+  - id: daylily-flower
+    zh: 金針
+    wiki: 萱草
+    season_months: [7, 8, 9]
+    origin_areas: [花蓮六十石山, 赤科山, 台東太麻里]
+    zh_alt: [金針花, 萱草]
+
+  - id: banana-flower
+    zh: 香蕉花
+    wiki: 香蕉
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [南投, 屏東]
+    zh_alt: [蕉花]
+
+  - id: pumpkin-flower
+    zh: 南瓜花
+    wiki: 南瓜
+    season_months: [4, 5, 6, 7, 8]
+    origin_areas: [全台]
+
+  # ===== 菇類 =====
+  - id: shiitake
+    zh: 香菇
+    wiki: 香菇
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [南投埔里, 台中新社]
+    zh_alt: [冬菇, 花菇]
+
+  - id: enoki
+    zh: 金針菇
+    wiki: 金針菇
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [台中新社, 南投]
+
+  - id: king-oyster
+    zh: 杏鮑菇
+    wiki: 杏鮑菇
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [台中新社, 南投]
+
+  - id: button-mushroom
+    zh: 洋菇
+    wiki: 洋菇
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [台中, 彰化]
+
+  - id: bunashimeji
+    zh: 鴻禧菇
+    wiki: 玉蕈離褶傘
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [台中新社]
+    zh_alt: [本菇]
+
+  - id: maitake
+    zh: 舞菇
+    wiki: 舞茸
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [台中新社]
+
+  - id: oyster-mushroom
+    zh: 秀珍菇
+    wiki: 平菇
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [台中, 南投]
+
+  - id: white-shimeji
+    zh: 雪白菇
+    wiki: 玉蕈離褶傘
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [台中新社]
+
+  - id: lions-mane
+    zh: 猴頭菇
+    wiki: 猴頭菇
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [太空包栽培]
+
+  - id: black-fungus
+    zh: 黑木耳
+    wiki: 黑木耳
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [全台]
+    zh_alt: [雲耳]
+
+  - id: white-fungus
+    zh: 白木耳
+    wiki: 銀耳
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [太空包栽培]
+    zh_alt: [銀耳, 雪耳]
+
+  - id: straw-mushroom
+    zh: 草菇
+    wiki: 草菇
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [台南, 屏東]
+
+  # ===== 蔥蒜類 =====
+  - id: green-onion
+    zh: 青蔥
+    wiki: 蔥
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [宜蘭三星, 雲林]
+    zh_alt: [蔥, 三星蔥]
+
+  - id: garlic-shoot
+    zh: 蒜苗
+    wiki: 蒜
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [雲林, 彰化]
+    zh_alt: [青蒜]
+
+  - id: shallot
+    zh: 紅蔥頭
+    wiki: 紅蔥頭
+    season_months: [12, 1, 2, 3]
+    origin_areas: [雲林, 屏東]
+    zh_alt: [油蔥]
+
+  - id: chinese-chive
+    zh: 韭菜
+    wiki: 韭
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [雲林, 彰化]
+
+  - id: yellow-chive
+    zh: 韭黃
+    wiki: 韭
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [桃園大溪]
+
+  - id: chive-flower
+    zh: 韭菜花
+    wiki: 韭
+    season_months: [9, 10, 11]
+    origin_areas: [全台]
+
+  - id: leek
+    zh: 蒜苔
+    wiki: 蒜
+    season_months: [4, 5, 6]
+    origin_areas: [雲林, 彰化]
+
+  # ===== 香草類 =====
+  - id: cilantro
+    zh: 香菜
+    wiki: 芫荽
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [全台]
+    zh_alt: [芫荽, 莞荽]
+
+  - id: thai-basil
+    zh: 九層塔
+    wiki: 羅勒
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台]
+    zh_alt: [羅勒]
+
+  - id: mint
+    zh: 薄荷
+    wiki: 薄荷
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [全台]
+
+  - id: rosemary
+    zh: 迷迭香
+    wiki: 迷迭香
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [全台]
+
+  - id: thyme
+    zh: 百里香
+    wiki: 百里香屬
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台溫室]
+
+  - id: dill
+    zh: 蒔蘿
+    wiki: 蒔蘿
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [全台溫室]
+
+  - id: roselle
+    zh: 洛神花
+    wiki: 洛神花
+    season_months: [10, 11, 12]
+    origin_areas: [台東金峰]
+    zh_alt: [玫瑰茄]
+
+  # ===== 嫩芽 =====
+  - id: bean-sprout
+    zh: 黃豆芽
+    wiki: 豆芽
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [全台]
+
+  - id: mung-bean-sprout
+    zh: 綠豆芽
+    wiki: 豆芽
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [全台]
+    zh_alt: [銀芽]
+
+  - id: alfalfa-sprout
+    zh: 苜蓿芽
+    wiki: 紫花苜蓿
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [全台溫室]
+
+  - id: pea-sprout-purple
+    zh: 紫高麗芽
+    wiki: 結球甘藍
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [全台溫室]
+
+  - id: bamboo-shoot
+    zh: 桂竹筍
+    wiki: 桂竹
+    season_months: [4, 5]
+    origin_areas: [南投, 嘉義]
+
+  - id: bamboo-shoot-green
+    zh: 綠竹筍
+    wiki: 綠竹
+    season_months: [5, 6, 7, 8, 9, 10]
+    origin_areas: [新北觀音山, 雲林古坑]
+
+  - id: bamboo-shoot-mazhu
+    zh: 麻竹筍
+    wiki: 麻竹
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台山區]
+
+  - id: bamboo-shoot-winter
+    zh: 冬筍
+    wiki: 孟宗竹
+    season_months: [11, 12, 1, 2]
+    origin_areas: [南投鹿谷, 嘉義]
+
+  # ===== 水生 =====
+  - id: water-bamboo
+    zh: 茭白筍
+    wiki: 菰
+    season_months: [5, 6, 7, 8, 9, 10]
+    origin_areas: [南投埔里, 苗栗]
+    zh_alt: [美人腿]
+
+  - id: water-caltrop
+    zh: 菱角
+    wiki: 菱
+    season_months: [9, 10, 11]
+    origin_areas: [台南官田]
+
+  - id: arrow-leaf
+    zh: 茨菇葉
+    wiki: 慈姑
+    season_months: [11, 12, 1, 2]
+    origin_areas: [新竹, 苗栗]
+
+  # ===== 山地 / 原住民野菜 =====
+  - id: bird-nest-fern
+    zh: 山蘇
+    wiki: 山蘇
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [花蓮, 台東, 南投]
+    zh_alt: [台灣山蘇花]
+
+  - id: vegetable-fern
+    zh: 過貓
+    wiki: 過溝菜蕨
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [全台山區]
+    zh_alt: [過溝菜蕨]
+
+  - id: rattan-shoot
+    zh: 藤心
+    wiki: 黃藤屬
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [花蓮, 台東]
+
+  - id: pigeon-pea
+    zh: 樹豆
+    wiki: 木豆
+    season_months: [11, 12, 1, 2]
+    origin_areas: [台東, 屏東]
+    zh_alt: [木豆]
+
+  - id: tana
+    zh: 刺蔥
+    wiki: 食茱萸
+    season_months: [3, 4, 5, 6, 7, 8, 9]
+    origin_areas: [全台山區]
+    zh_alt: [食茱萸]
+
+  - id: black-nightshade
+    zh: 龍葵
+    wiki: 龍葵
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10, 11]
+    origin_areas: [全台]
+    zh_alt: [烏甜仔菜]
+
+  - id: chuan-qi
+    zh: 川七
+    wiki: 落葵薯
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10, 11]
+    origin_areas: [全台]
+    zh_alt: [洋落葵]
+
+  - id: red-quinoa
+    zh: 紅藜
+    wiki: 紅藜
+    season_months: [12, 1, 2]
+    origin_areas: [屏東, 台東]
+    zh_alt: [台灣藜]
+
+  - id: foxtail-millet
+    zh: 小米
+    wiki: 小米
+    season_months: [6, 7, 8]
+    origin_areas: [台東, 屏東]
+    zh_alt: [粟]
+
+  - id: ashitaba
+    zh: 明日葉
+    wiki: 明日葉
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [全台]
+    zh_alt: [鹹草]
+
+  - id: stink-bean
+    zh: 臭菜
+    wiki: 臭豆
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [南投仁愛]
+
+  # ===== 其他 =====
+  - id: water-lily-pad
+    zh: 水蓮
+    wiki: 龍骨瓣莕菜
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [高雄美濃]
+    zh_alt: [野蓮]
+
+  - id: lotus-seed
+    zh: 蓮子
+    wiki: 蓮
+    season_months: [7, 8, 9, 10]
+    origin_areas: [台南白河]
+
+  - id: bamboo-leaf
+    zh: 月桃
+    wiki: 月桃
+    season_months: [4, 5, 6, 7, 8]
+    origin_areas: [全台山區]
+    zh_alt: [月桃葉]
+
+  - id: chinese-leek
+    zh: 韭菜花
+    wiki: 韭
+    season_months: [9, 10, 11]
+    origin_areas: [全台]
+
+  - id: kohlrabi
+    zh: 大頭菜
+    wiki: 球莖甘藍
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [雲林, 彰化]
+    zh_alt: [球莖甘藍]
+
+  - id: sayote-vine
+    zh: 芋梗
+    wiki: 芋
+    season_months: [4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [南部]
+    zh_alt: [芋頭莖]
+
+  - id: pak-choi-shanghai
+    zh: 上海青
+    wiki: 青江菜
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [全台]
+
+  - id: chinese-mustard
+    zh: 雪裡紅
+    wiki: 芥菜
+    season_months: [11, 12, 1, 2]
+    origin_areas: [雲林, 嘉義]
+    zh_alt: [雪菜]
+
+  - id: artichoke
+    zh: 朝鮮薊
+    wiki: 朝鮮薊
+    season_months: [3, 4, 5]
+    origin_areas: [台中, 彰化]
+
+  - id: asparagus
+    zh: 蘆筍
+    wiki: 蘆筍
+    season_months: [3, 4, 5, 6, 7, 8, 9, 10]
+    origin_areas: [台南, 嘉義]
+    zh_alt: [石刁柏]
+
+  - id: arugula
+    zh: 芝麻葉
+    wiki: 芝麻菜
+    season_months: [11, 12, 1, 2, 3]
+    origin_areas: [全台溫室]
+    zh_alt: [芝麻菜]
+
+  - id: chayote-shoot-mountain
+    zh: 山蘇花
+    wiki: 山蘇
+    season_months: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    origin_areas: [花蓮]
+
+  - id: black-soybean
+    zh: 黑豆
+    wiki: 大豆
+    season_months: [10, 11, 12, 1]
+    origin_areas: [屏東, 嘉義]
+    zh_alt: [黑大豆]
+
+  - id: peanut
+    zh: 花生
+    wiki: 花生
+    season_months: [10, 11, 12, 1, 2, 3]
+    origin_areas: [雲林, 彰化, 嘉義]
+    zh_alt: [土豆, 落花生]
